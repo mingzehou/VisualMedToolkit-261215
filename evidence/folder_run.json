@@ -1,0 +1,74 @@
+{
+  "cv.aopsam.aop_seg": {
+    "seconds": 5.6624,
+    "sha256": "f174c2b5d78f067b3ec7ed2d5e4bf7a3c2bb36ef64259471ef2367615e36de13"
+  },
+  "cv.biometrynet.ucl_apad": {
+    "seconds": 2.1479,
+    "sha256": "d26615e4d9b4596f919095726bf379d019556da8f634c91285f3714777d632e2"
+  },
+  "cv.biometrynet.ucl_bpd": {
+    "seconds": 2.2192,
+    "sha256": "566309592209f49bdfb007bd200173025f22c357caf4b59cd9878263ffb3e7ee"
+  },
+  "cv.biometrynet.ucl_fl": {
+    "seconds": 2.0069,
+    "sha256": "a3bb464199045460b840ee4c1dce64ebe58992e13dd5576d9b44d8cfeeaf72af"
+  },
+  "cv.biometrynet.ucl_ofd": {
+    "seconds": 1.9935,
+    "sha256": "35b08f3ca504ab7fffd25071d8c7db0831b439ccb1787f546e349e9c06fe9031"
+  },
+  "cv.biometrynet.ucl_tad": {
+    "seconds": 1.9097,
+    "sha256": "5805d4745278afd9153ff7753a5952ab4996308bf178998cfd648cf15268c226"
+  },
+  "cv.brains.bcd": {
+    "seconds": 56.8067,
+    "sha256": "52d6cbf60ed9fd7cb27c5a94dcbf9d44d1fecb848481a0d8000c0778ae9656a8"
+  },
+  "cv.laborview.labor_plane": {
+    "seconds": 0.4934,
+    "sha256": "5d14050e6471a7ddaf148958f16ff6dffee3570b3520943c85447d774c0d6c53"
+  },
+  "cv.laborview.labor_seg": {
+    "seconds": 0.4989,
+    "sha256": "42d88859fc334a43e93a47d64f6bd131b73b32b746d0393019ea4a7808f32a50"
+  },
+  "cv.simpleitk.bspline": {
+    "seconds": 0.3497,
+    "sha256": "61469d69dedbbe2e7bd517bb088bb940ab0b3b6e7e71d69d6678b915ec6f938a"
+  },
+  "cv.simpleitk.diffusion": {
+    "seconds": 0.3842,
+    "sha256": "514d21bec781c3c25b282a9a775345995151ad2e9eaf01cb5c4c5e7d1d14e5ed"
+  },
+  "cv.simpleitk.n4": {
+    "seconds": 1.1477,
+    "sha256": "16f06200f02baf76aa2d5954937f59f11c20c302ffe5ec1a7ea5c05ef61648ba"
+  },
+  "cv.yolo26s.cardiac": {
+    "seconds": 2.7362,
+    "sha256": "8116d1f07aa4d0853b0dfc2014b7f017769d0947bc88bfec4a547a520a4a83b6"
+  },
+  "cv.yolo26s.dental": {
+    "seconds": 0.7,
+    "sha256": "07e9c8b7184cc4f2864abaf6eadf50a4342ba2ad82751a8e7b76d74777e27b45"
+  },
+  "cv.yolo26s.knee": {
+    "seconds": 0.6118,
+    "sha256": "72d65bc63996543adcffca3985536d758ad552cf249a81862b8204541e4d2749"
+  },
+  "cv.yolo26s.kvasir": {
+    "seconds": 2.7244,
+    "sha256": "89299608c75fcd1585e6dc53571107381317c2ff27ccfeef802f56ac227dcc3c"
+  },
+  "cv.yolo26s.polyp": {
+    "seconds": 2.8088,
+    "sha256": "f8a8a8195b1e6bb0ff08f41450fa666dd3042933d8117d4f627eca0092ad6ba7"
+  },
+  "cv.yolo26s.polypdb": {
+    "seconds": 2.7791,
+    "sha256": "89299608c75fcd1585e6dc53571107381317c2ff27ccfeef802f56ac227dcc3c"
+  }
+}

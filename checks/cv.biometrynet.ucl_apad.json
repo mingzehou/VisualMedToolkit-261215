@@ -1,0 +1,62 @@
+{
+  "asset_id": "cv.biometrynet.ucl_apad",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.biometrynet.ucl_apad",
+    "stdout": "{\"asset_id\": \"cv.biometrynet.ucl_apad\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1167,
+    "tree_rss_mib": 20.73
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.biometrynet.ucl_apad --smoke",
+    "stdout": "{\"asset_id\": \"cv.biometrynet.ucl_apad\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/landmarks.json\", \"unit\": \"1\"}",
+    "seconds": 2.2112,
+    "tree_rss_mib": 335.29
+  },
+  "output": {
+    "metric": "APAD",
+    "distance_mm": 50.715227679540064
+  },
+  "relocated_audit": {
+    "metric": "APAD",
+    "shape_yx": [
+      720,
+      960
+    ],
+    "crop_cx_cy_side_px": [
+      480.0,
+      360.0,
+      750.0
+    ],
+    "points_xy_px": [
+      [
+        430.0,
+        398.0
+      ],
+      [
+        670.0,
+        403.0
+      ]
+    ],
+    "peaks": [
+      0.09925611317157745,
+      0.4383975565433502
+    ],
+    "distance_px": 240.0520782470703,
+    "spacing_yx_mm": [
+      0.211267605633803,
+      0.211267605633803
+    ],
+    "distance_mm": 50.715227679540064,
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "c1237b5ec10ba1e2939abfbee064aba1c8d31bd9",
+    "unit": "1",
+    "uri": "outputs/landmarks.json",
+    "method": "ucl_apad",
+    "sha256": "d26615e4d9b4596f919095726bf379d019556da8f634c91285f3714777d632e2",
+    "elapsed_s": 2.062
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "labor_plane-demo",
+  "question": "请输出LaborView 切面二分类原始编号。",
+  "patient_note": "",
+  "lang": "zh",
+  "media": [
+    {
+      "media_id": "image-1",
+      "uri": "inputs/image.png",
+      "modality": "US",
+      "kind": "image_2d",
+      "format": "png",
+      "geometry": {
+        "shape": [
+          256,
+          256
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "asset_id": "cv.yolo26s.cardiac",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.cardiac",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.cardiac\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1038,
+    "tree_rss_mib": 20.49
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.cardiac --smoke",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.cardiac\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/boxes.json\", \"unit\": \"1\"}",
+    "seconds": 3.9122,
+    "tree_rss_mib": 478.0
+  },
+  "output": {
+    "count": 2,
+    "classes": [
+      "whole_heart",
+      "left_ventricle"
+    ]
+  },
+  "relocated_audit": {
+    "count": 2,
+    "shape_yx": [
+      256,
+      232
+    ],
+    "labels": [
+      "whole_heart",
+      "left_ventricle"
+    ],
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "9ced79555b1472ac989f283fd69ab2ec8158354b",
+    "unit": "1",
+    "uri": "outputs/boxes.json",
+    "method": "cardiac",
+    "sha256": "8116d1f07aa4d0853b0dfc2014b7f017769d0947bc88bfec4a547a520a4a83b6",
+    "elapsed_s": 4.188
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

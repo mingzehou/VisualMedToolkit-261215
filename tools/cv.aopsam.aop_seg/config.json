@@ -1,0 +1,34 @@
+{
+  "op": "aop_seg",
+  "revision": "1b7c30d01b4e92ec6c52e0521a7128e6317b605b",
+  "slots": {
+    "image": {
+      "modality": "US",
+      "kind": "image_2d",
+      "formats": [
+        "png",
+        "jpeg"
+      ],
+      "view": "intrapartum_midsagittal"
+    }
+  },
+  "product": "mask.png",
+  "files": {
+    "vendor/cnn_embedding_modules/Muti_Scale/MSBranch.py": "3aa5ca54635ce575dbce40b6be89a335738a20c69acb68c775e17448bf651bb4",
+    "vendor/models/segment_anything_aopsam/__init__.py": "5363fb9eae138caa8dad7efa8eb1793df8c76008e2ad27cc33519d45c851a002",
+    "vendor/models/segment_anything_aopsam/automatic_mask_generator.py": "c2b7814681c043473b83f2b880f7bc4f99b0031c3beb16e1128b33782419b2fe",
+    "vendor/models/segment_anything_aopsam/build_aopsam.py": "31c57edf779544be375b20d59fb2fce466da0b1f3decf232fac5dfd8fd0d1f28",
+    "vendor/models/segment_anything_aopsam/modeling/__init__.py": "7615625c962f32c3de44e5f756ea28383ad2ac304c04ffd945c63e9a95f7c401",
+    "vendor/models/segment_anything_aopsam/modeling/aopsam.py": "8f4348eb98f1701ba04c291f9d45f5d9a742050fd7c6fa7122908f743decbfb5",
+    "vendor/models/segment_anything_aopsam/modeling/common.py": "27cb2d959d1ccb2d3949f61d5b740c98be5cbe59b40380bb415634ced243e29c",
+    "vendor/models/segment_anything_aopsam/modeling/image_encoder.py": "3059b4ef8b6b6333aab8bed7cf3eae961be1fad7aec1e09e28d92a91a454aaa5",
+    "vendor/models/segment_anything_aopsam/modeling/mask_decoder.py": "63fac0b8932c3754527f8f27ab7dedbe3cb48719007c2ea3bca07d93e3159d75",
+    "vendor/models/segment_anything_aopsam/modeling/prompt_encoder.py": "106f7ef62c3196339eab3d722926b6f76bc572e5f14eb25dd8cbeb583b6a5421",
+    "vendor/models/segment_anything_aopsam/modeling/transformer.py": "637effb53206c7d410a0034d35368e45b8cf59b99355653acfa2d90e81a5a265",
+    "vendor/models/segment_anything_aopsam/utils/__init__.py": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+    "vendor/models/segment_anything_aopsam/utils/amg.py": "5c10f8dd63facb642ff090f61426b35b3c6c3a07e72839595cb04d74828b1d39",
+    "vendor/models/segment_anything_aopsam/utils/onnx.py": "b4410ac1dc9a7bb3a09827520fa08454f9b397608775e2fe4ebfb7c8dbb02666",
+    "vendor/models/segment_anything_aopsam/utils/transforms.py": "26a649f2bca8a4a24b4d56617487a9a54c4279e559b2b813c9de38f58a60107c",
+    "weights/aopsam_vit_b.pth": "f161e1d385e02124fb6173374c66b2b6e294c1f5a6fce7b19a9a8d634517383c"
+  }
+}

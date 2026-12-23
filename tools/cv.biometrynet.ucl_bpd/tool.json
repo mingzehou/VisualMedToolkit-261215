@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.biometrynet.ucl_bpd",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "biometrynet_ucl_bpd",
+  "method": "BiometryNet-HRNet-W18-UCL-BPD",
+  "aliases": [
+    "胎儿双顶径端点与长度",
+    "fetal biparietal diameter landmarks",
+    "biometrynet_ucl_bpd"
+  ],
+  "description": "胎儿双顶径端点与长度 / fetal biparietal diameter landmarks",
+  "source": "https://github.com/surgical-vision/Multicentre-Fetal-Biometry",
+  "source_revision": "c1237b5ec10ba1e2939abfbee064aba1c8d31bd9",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "ucl_bpd",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "fetal_head_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "US",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "fetal_head"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "biometrynet_ucl_bpd",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

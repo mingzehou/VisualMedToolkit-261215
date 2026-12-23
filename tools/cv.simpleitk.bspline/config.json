@@ -1,0 +1,16 @@
+{
+  "op": "bspline",
+  "revision": "ff80980f841953582b1f6f2815a1879ddfa62783",
+  "slots": {
+    "image": {
+      "modality": "MRI",
+      "kind": "volume_3d",
+      "formats": [
+        "nifti"
+      ],
+      "view": "structural"
+    }
+  },
+  "product": "image.nii.gz",
+  "files": {}
+}

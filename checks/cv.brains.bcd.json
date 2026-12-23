@@ -1,0 +1,36 @@
+{
+  "asset_id": "cv.brains.bcd",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.brains.bcd",
+    "stdout": "{\"asset_id\": \"cv.brains.bcd\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1101,
+    "tree_rss_mib": 20.17
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.brains.bcd --smoke",
+    "stdout": "{\"asset_id\": \"cv.brains.bcd\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/points.json\", \"unit\": \"1\"}",
+    "seconds": 39.3697,
+    "tree_rss_mib": 611.24
+  },
+  "output": {
+    "count": 51,
+    "outside": [],
+    "ac_pc_mm": 26.238019082184156
+  },
+  "relocated_audit": {
+    "count": 51,
+    "outside": [],
+    "ac_pc_mm": 26.238019082184156,
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "53c8ab292a19f5648865d3f269c68a3e98f13343",
+    "unit": "1",
+    "uri": "outputs/points.json",
+    "method": "bcd",
+    "sha256": "52d6cbf60ed9fd7cb27c5a94dcbf9d44d1fecb848481a0d8000c0778ae9656a8",
+    "elapsed_s": 31.438
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

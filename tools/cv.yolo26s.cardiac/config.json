@@ -1,0 +1,18 @@
+{
+  "op": "cardiac",
+  "revision": "9ced79555b1472ac989f283fd69ab2ec8158354b",
+  "slots": {
+    "image": {
+      "modality": "MRI",
+      "kind": "image_2d",
+      "formats": [
+        "png"
+      ],
+      "view": "cardiac_sax"
+    }
+  },
+  "product": "boxes.json",
+  "files": {
+    "weights/best.pt": "8ab1fdd0c0079fc871cf4fac389edc48d93f96028d53d84904513eb18bb1d534"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "op": "labor_plane",
+  "revision": "d89e495e0f224b06250fed66da9913785bf5b874",
+  "slots": {
+    "image": {
+      "modality": "US",
+      "kind": "image_2d",
+      "formats": [
+        "png",
+        "jpeg"
+      ]
+    }
+  },
+  "product": "plane.json",
+  "files": {
+    "weights/laborview_mobilevit.onnx": "8ca2d767d35b435ad95bb073302db739c9d30a722660b16302a3347a4ae52742"
+  }
+}

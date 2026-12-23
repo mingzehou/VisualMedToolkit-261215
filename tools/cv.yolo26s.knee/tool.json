@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.yolo26s.knee",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "yolo26s_knee",
+  "method": "YOLO26s-ONNX-knee",
+  "aliases": [
+    "膝片 ACL 标注区域检测框",
+    "knee radiograph ACL region",
+    "yolo26s_knee"
+  ],
+  "description": "膝片 ACL 标注区域检测框 / knee radiograph ACL region",
+  "source": "https://huggingface.co/kenantabak/yolo26s-knee-xray-acl-detection-tr",
+  "source_revision": "6f2e964625b583143fcab64b3333812fb80c67ba",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "knee",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "knee_ap_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "XR",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "knee_ap"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "yolo26s_knee",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

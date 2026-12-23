@@ -1,0 +1,701 @@
+{
+  "ultralytics": "8.4.226",
+  "torch": "2.12.0+cpu",
+  "cardiac": {
+    "repo": "JerryX/cardiac_toolkit",
+    "revision": "9ced79555b1472ac989f283fd69ab2ec8158354b",
+    "file": "detection/models/whole_heart_yolov26/checkpoints/whole_heart_yolov26s.pt",
+    "sha256": "8ab1fdd0c0079fc871cf4fac389edc48d93f96028d53d84904513eb18bb1d534",
+    "bytes": 20322366,
+    "version": "8.4.33",
+    "imgsz": 640,
+    "scale": "s",
+    "names": {
+      "0": "whole_heart",
+      "1": "left_ventricle"
+    },
+    "model_yaml": "yolo26s.yaml",
+    "nc": 2,
+    "reg_max": 1,
+    "end2end": false,
+    "parameters": 9949412,
+    "signature": "ecd01c152d256db0c5edc5c9beeec1940815f5070f9e52e7b3dc948651b5e8a2",
+    "structure": "bc0082b9e00fd78710a6fd9c6c66e5d2a81d9d0d68274d5c55b898cf778c9bff",
+    "candidates": {
+      "s": {
+        "observed": 708,
+        "reference": 708,
+        "matched": 708,
+        "reference_parameters": 9949412,
+        "structure_match": true,
+        "observed_modules": 454,
+        "reference_modules": 454,
+        "module_diffs": [],
+        "signature": "ecd01c152d256db0c5edc5c9beeec1940815f5070f9e52e7b3dc948651b5e8a2",
+        "structure": "bc0082b9e00fd78710a6fd9c6c66e5d2a81d9d0d68274d5c55b898cf778c9bff",
+        "strict_load": true,
+        "forward_diff": 0.0,
+        "forward_shape": [
+          1,
+          6,
+          1344
+        ]
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": true,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "xr": {
+    "repo": "kenantabak/yolo26s-dental-xray-pathology-detection-tr",
+    "revision": "ee12fa52d8b4600845df765eca0af6a19b348374",
+    "file": "best.pt",
+    "sha256": "9645750deabd17d5610c804226d3e10eb80a277dacd20463537f8954c45ba19e",
+    "bytes": 19368977,
+    "version": "8.3.0",
+    "imgsz": 640,
+    "scale": "s",
+    "names": {
+      "0": "Cavity",
+      "1": "Fillings",
+      "2": "Impacted Tooth",
+      "3": "Implant"
+    },
+    "model_yaml": "yolo26s.yaml",
+    "nc": 4,
+    "reg_max": 16,
+    "end2end": false,
+    "parameters": 9504668,
+    "signature": "94ba0206f47ea1379e1381e9e6ead3ab234a90c51280252f9feac52d1b3018da",
+    "structure": "a35d8a241141284997eb8c8766fe044ad93bdb8bdcce226c77f3890957025f58",
+    "candidates": {
+      "s": {
+        "observed": 589,
+        "reference": 708,
+        "matched": 510,
+        "reference_parameters": 9950960,
+        "structure_match": false,
+        "observed_modules": 373,
+        "reference_modules": 454,
+        "module_diffs": [
+          [
+            114,
+            [
+              "model.9",
+              "SPPF",
+              {
+                "f": -1,
+                "i": 9
+              }
+            ],
+            [
+              "model.9",
+              "SPPF",
+              {
+                "f": -1,
+                "i": 9,
+                "add": true
+              }
+            ]
+          ],
+          [
+            118,
+            [
+              "model.9.cv2",
+              "Conv",
+              {}
+            ],
+            [
+              "model.9.cv1.act",
+              "Identity",
+              {}
+            ]
+          ]
+        ],
+        "signature": "5fc172c60156d60a5d1c70458749d0d6086b3a544922fe78a49a25ed13c5888d",
+        "structure": "2bc3eab9e5b9004d216083f96f2dc9b6d6030ae584b3be7b1700f475e8de59bd",
+        "strict_load": false
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": false,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "knee": {
+    "repo": "kenantabak/yolo26s-knee-xray-acl-detection-tr",
+    "revision": "6f2e964625b583143fcab64b3333812fb80c67ba",
+    "file": "best.pt",
+    "sha256": "65b4bb76136531bade7e754a32c62e1432a5785839245147deb23f9f660daee8",
+    "bytes": 19325393,
+    "version": "8.3.0",
+    "imgsz": 320,
+    "scale": "s",
+    "names": {
+      "0": "acl"
+    },
+    "model_yaml": "yolo26s.yaml",
+    "nc": 1,
+    "reg_max": 16,
+    "end2end": false,
+    "parameters": 9503507,
+    "signature": "a600c0541516255c2912c3c270c23a4119d0fa05d34273b2d2e96120796a390e",
+    "structure": "f5491ddd752d772cf2743a8fd73dce5061075329629c1deab59ee14989807be3",
+    "candidates": {
+      "s": {
+        "observed": 589,
+        "reference": 708,
+        "matched": 510,
+        "reference_parameters": 9948638,
+        "structure_match": false,
+        "observed_modules": 373,
+        "reference_modules": 454,
+        "module_diffs": [
+          [
+            114,
+            [
+              "model.9",
+              "SPPF",
+              {
+                "f": -1,
+                "i": 9
+              }
+            ],
+            [
+              "model.9",
+              "SPPF",
+              {
+                "f": -1,
+                "i": 9,
+                "add": true
+              }
+            ]
+          ],
+          [
+            118,
+            [
+              "model.9.cv2",
+              "Conv",
+              {}
+            ],
+            [
+              "model.9.cv1.act",
+              "Identity",
+              {}
+            ]
+          ]
+        ],
+        "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+        "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+        "strict_load": false
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": false,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "radio": {
+    "repo": "lukasiktar11/dental-radiography-yolo26",
+    "revision": "954e798e025c993a34a88f8ffe73742bd00a24a5",
+    "file": "best.pt",
+    "sha256": "16b3f155dfeb8a8d65c4c036aa4078eadc0ef3fc148379e0bbc312f00bdf1c09",
+    "bytes": 44115282,
+    "version": "8.4.120",
+    "imgsz": 640,
+    "scale": "m",
+    "names": {
+      "0": "Caries",
+      "1": "Crown",
+      "2": "Filling",
+      "3": "Implant",
+      "4": "Malaligned",
+      "5": "Mandibular Canal",
+      "6": "Missing teeth",
+      "7": "Periapical lesion",
+      "8": "Retained root",
+      "9": "Root Canal Treatment",
+      "10": "Root Piece",
+      "11": "impacted tooth",
+      "12": "maxillary sinus",
+      "13": "Bone Loss",
+      "14": "Fracture teeth",
+      "15": "Permanent Teeth",
+      "16": "Supra Eruption",
+      "17": "TAD",
+      "18": "abutment",
+      "19": "attrition",
+      "20": "bone defect",
+      "21": "gingival former",
+      "22": "metal band",
+      "23": "orthodontic brackets",
+      "24": "permanent retainer",
+      "25": "post - core",
+      "26": "plating",
+      "27": "wire",
+      "28": "Cyst",
+      "29": "Root resorption",
+      "30": "Primary teeth"
+    },
+    "model_yaml": "yolo26m.yaml",
+    "nc": 31,
+    "reg_max": 1,
+    "end2end": false,
+    "parameters": 21820690,
+    "signature": "c85885d750d33f5f4181d829f74ca2c570d243b675a5c8a46a5d670475dd25fa",
+    "structure": "00ed897b211f490239a037465498ee7daea6d4106c8ff89ab04de79ce45e89d6",
+    "candidates": {
+      "s": {
+        "observed": 768,
+        "reference": 708,
+        "matched": 282,
+        "reference_parameters": 9971858,
+        "structure_match": false,
+        "observed_modules": 490,
+        "reference_modules": 454,
+        "module_diffs": [
+          [
+            17,
+            [
+              "model.2.m.0",
+              "C3k",
+              {}
+            ],
+            [
+              "model.2.m.0",
+              "Bottleneck",
+              {
+                "add": true
+              }
+            ]
+          ],
+          [
+            19,
+            [
+              "model.2.m.0.cv1.conv",
+              "Conv2d",
+              {
+                "kernel_size": [
+                  1,
+                  1
+                ],
+                "stride": [
+                  1,
+                  1
+                ],
+                "padding": [
+                  0,
+                  0
+                ],
+                "dilation": [
+                  1,
+                  1
+                ],
+                "groups": 1
+              }
+            ],
+            [
+              "model.2.m.0.cv1.conv",
+              "Conv2d",
+              {
+                "kernel_size": [
+                  3,
+                  3
+                ],
+                "stride": [
+                  1,
+                  1
+                ],
+                "padding": [
+                  1,
+                  1
+                ],
+                "dilation": [
+                  1,
+                  1
+                ],
+                "groups": 1
+              }
+            ]
+          ]
+        ],
+        "signature": "7f05ff9fc421b3bada7e0d256862b65a6c3c7664e5457b51c0340031be2e3bf0",
+        "structure": "597c1a94ec70bfc948eda6c8e3368bdf4b79b554bf13aad0b53aa9da2d133407",
+        "strict_load": false
+      },
+      "m": {
+        "observed": 768,
+        "reference": 768,
+        "matched": 768,
+        "reference_parameters": 21820690,
+        "structure_match": true,
+        "observed_modules": 490,
+        "reference_modules": 490,
+        "module_diffs": [],
+        "signature": "c85885d750d33f5f4181d829f74ca2c570d243b675a5c8a46a5d670475dd25fa",
+        "structure": "00ed897b211f490239a037465498ee7daea6d4106c8ff89ab04de79ce45e89d6",
+        "strict_load": true,
+        "forward_diff": 0.0,
+        "forward_shape": [
+          1,
+          35,
+          1344
+        ]
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": true,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "polypgen_wli": {
+    "repo": "AI-for-Medicine-and-Health/polyp-regime-bench-models",
+    "revision": "d805183547893545a53d68c917fa613818f5b7f3",
+    "file": "checkpoints/pretrained_aug10x/seed88/polypgen_wli/yolo26_s/best.pt",
+    "sha256": "1862e9829cc88a241cdfc9d8c0f5058361b0b5f526504e67dc4798e40e1da368",
+    "bytes": 20340463,
+    "version": "8.4.130",
+    "imgsz": 640,
+    "scale": "s",
+    "names": {
+      "0": "item"
+    },
+    "model_yaml": "yolo26s.yaml",
+    "nc": 1,
+    "reg_max": 1,
+    "end2end": false,
+    "parameters": 9948638,
+    "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+    "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+    "candidates": {
+      "s": {
+        "observed": 708,
+        "reference": 708,
+        "matched": 708,
+        "reference_parameters": 9948638,
+        "structure_match": true,
+        "observed_modules": 454,
+        "reference_modules": 454,
+        "module_diffs": [],
+        "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+        "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+        "strict_load": true,
+        "forward_diff": 0.0,
+        "forward_shape": [
+          1,
+          5,
+          1344
+        ]
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": true,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "kvasir_seg": {
+    "repo": "AI-for-Medicine-and-Health/polyp-regime-bench-models",
+    "revision": "d805183547893545a53d68c917fa613818f5b7f3",
+    "file": "checkpoints/pretrained_aug10x/seed88/kvasir_seg/yolo26_s/best.pt",
+    "sha256": "4d81fbb74b276bbf6692b70597928d15c00b8b253378251ab9ad969d7a32b08c",
+    "bytes": 20348335,
+    "version": "8.4.130",
+    "imgsz": 640,
+    "scale": "s",
+    "names": {
+      "0": "item"
+    },
+    "model_yaml": "yolo26s.yaml",
+    "nc": 1,
+    "reg_max": 1,
+    "end2end": false,
+    "parameters": 9948638,
+    "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+    "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+    "candidates": {
+      "s": {
+        "observed": 708,
+        "reference": 708,
+        "matched": 708,
+        "reference_parameters": 9948638,
+        "structure_match": true,
+        "observed_modules": 454,
+        "reference_modules": 454,
+        "module_diffs": [],
+        "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+        "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+        "strict_load": true,
+        "forward_diff": 0.0,
+        "forward_shape": [
+          1,
+          5,
+          1344
+        ]
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": true,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "polypdb_wli": {
+    "repo": "AI-for-Medicine-and-Health/polyp-regime-bench-models",
+    "revision": "d805183547893545a53d68c917fa613818f5b7f3",
+    "file": "checkpoints/pretrained_aug10x/seed88/polypdb_wli/yolo26_s/best.pt",
+    "sha256": "f7c7b4787890a4d9863eae6aba2707fb83382ba570fe5ebf47186f964336446b",
+    "bytes": 20337775,
+    "version": "8.4.130",
+    "imgsz": 640,
+    "scale": "s",
+    "names": {
+      "0": "item"
+    },
+    "model_yaml": "yolo26s.yaml",
+    "nc": 1,
+    "reg_max": 1,
+    "end2end": false,
+    "parameters": 9948638,
+    "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+    "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+    "candidates": {
+      "s": {
+        "observed": 708,
+        "reference": 708,
+        "matched": 708,
+        "reference_parameters": 9948638,
+        "structure_match": true,
+        "observed_modules": 454,
+        "reference_modules": 454,
+        "module_diffs": [],
+        "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+        "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+        "strict_load": true,
+        "forward_diff": 0.0,
+        "forward_shape": [
+          1,
+          5,
+          1344
+        ]
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": true,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "abd": {
+    "repo": "huseyincavus/tr-abdomen-rad-weights",
+    "revision": "f41b9f221a0ac3531593f40e26408e199a8e47de",
+    "file": "best.pt",
+    "sha256": "6f47037353d22a1eef9c5d716a5b8c51c1d8e2adc0fc8428e173b8634fa77b22",
+    "bytes": 20617659,
+    "version": "8.4.93",
+    "imgsz": 1280,
+    "scale": "s",
+    "names": {
+      "0": "acute_appendicitis",
+      "1": "acute_cholecystitis",
+      "2": "acute_pancreatitis",
+      "3": "kidney_ureteral_stone",
+      "4": "acute_diverticulitis",
+      "5": "aaa_dissection"
+    },
+    "model_yaml": "yolo26s-p2.yaml",
+    "nc": 6,
+    "reg_max": 1,
+    "end2end": false,
+    "parameters": 9666064,
+    "signature": "407ba48157eb9eda46b7ce30d3257ed80cd180de6dde67e906b1e2b216893b16",
+    "structure": "a4fcbb40edf2c7eb55e9c0e7638c77c3fb81d2c4debd2859001a05c41c8756bc",
+    "candidates": {
+      "s": {
+        "observed": 902,
+        "reference": 708,
+        "matched": 360,
+        "reference_parameters": 9952508,
+        "structure_match": false,
+        "observed_modules": 574,
+        "reference_modules": 454,
+        "module_diffs": [
+          [
+            223,
+            [
+              "model.17",
+              "Upsample",
+              {
+                "f": -1,
+                "i": 17,
+                "scale_factor": 2.0,
+                "mode": "nearest"
+              }
+            ],
+            [
+              "model.17",
+              "Conv",
+              {
+                "f": -1,
+                "i": 17
+              }
+            ]
+          ],
+          [
+            224,
+            [
+              "model.18",
+              "Concat",
+              {
+                "f": [
+                  -1,
+                  2
+                ],
+                "i": 18,
+                "d": 1
+              }
+            ],
+            [
+              "model.17.conv",
+              "Conv2d",
+              {
+                "kernel_size": [
+                  3,
+                  3
+                ],
+                "stride": [
+                  2,
+                  2
+                ],
+                "padding": [
+                  1,
+                  1
+                ],
+                "dilation": [
+                  1,
+                  1
+                ],
+                "groups": 1
+              }
+            ]
+          ]
+        ],
+        "signature": "cd2a9447adaef64dd897ec778a88d99dd419a1951789648acfa3908a0d92fd70",
+        "structure": "51842f70a14df8de8af934b322323061943d0e21a1e53db5c895f415929641c8",
+        "strict_load": false
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": true,
+    "one2many": true,
+    "strides": [
+      4.0,
+      8.0,
+      16.0,
+      32.0
+    ]
+  },
+  "cyst": {
+    "repo": "kenantabak/yolo26s-dbrasiliensis-cyst-microscopy-tr",
+    "revision": "eeab06f4373ff13c3747b1a8e40dc33f59614445",
+    "file": "best.pt",
+    "sha256": "58a1d1222cba51044b1462f306fe107a43fdd8cf3c1a03e556214975e3e006df",
+    "bytes": 19352721,
+    "version": "8.3.0",
+    "imgsz": 640,
+    "scale": "s",
+    "names": {
+      "0": "cyst"
+    },
+    "model_yaml": "yolo26s.yaml",
+    "nc": 1,
+    "reg_max": 16,
+    "end2end": false,
+    "parameters": 9503507,
+    "signature": "a600c0541516255c2912c3c270c23a4119d0fa05d34273b2d2e96120796a390e",
+    "structure": "f5491ddd752d772cf2743a8fd73dce5061075329629c1deab59ee14989807be3",
+    "candidates": {
+      "s": {
+        "observed": 589,
+        "reference": 708,
+        "matched": 510,
+        "reference_parameters": 9948638,
+        "structure_match": false,
+        "observed_modules": 373,
+        "reference_modules": 454,
+        "module_diffs": [
+          [
+            114,
+            [
+              "model.9",
+              "SPPF",
+              {
+                "f": -1,
+                "i": 9
+              }
+            ],
+            [
+              "model.9",
+              "SPPF",
+              {
+                "f": -1,
+                "i": 9,
+                "add": true
+              }
+            ]
+          ],
+          [
+            118,
+            [
+              "model.9.cv2",
+              "Conv",
+              {}
+            ],
+            [
+              "model.9.cv1.act",
+              "Identity",
+              {}
+            ]
+          ]
+        ],
+        "signature": "c57e5f5ac55d73a2afc5467b3564bfe960ffa16dab8e6b0193f5561bedaa5932",
+        "structure": "d1a0d3bb7bf1040d34477b5cbed5da048fc77a10bd088990ae8f2525bfc6a7f0",
+        "strict_load": false
+      }
+    },
+    "yaml_end2end": true,
+    "one2one": false,
+    "one2many": true,
+    "strides": [
+      8.0,
+      16.0,
+      32.0
+    ]
+  }
+}

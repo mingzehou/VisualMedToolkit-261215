@@ -1,0 +1,8 @@
+{
+  "shape_yx": [
+    288,
+    384
+  ],
+  "boxes": [],
+  "conf_threshold": 0.25
+}

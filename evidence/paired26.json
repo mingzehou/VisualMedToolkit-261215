@@ -1,0 +1,479 @@
+{
+  "polyp": {
+    "n": 612,
+    "base_hits": 500,
+    "test_hits": 500,
+    "gained": 0,
+    "lost": 0,
+    "macro": 0.7758169877502316,
+    "groups": {
+      "1": {
+        "n": 25,
+        "base_hits": 19,
+        "test_hits": 19
+      },
+      "10": {
+        "n": 6,
+        "base_hits": 0,
+        "test_hits": 0
+      },
+      "11": {
+        "n": 22,
+        "base_hits": 15,
+        "test_hits": 15
+      },
+      "12": {
+        "n": 25,
+        "base_hits": 18,
+        "test_hits": 18
+      },
+      "13": {
+        "n": 25,
+        "base_hits": 20,
+        "test_hits": 20
+      },
+      "14": {
+        "n": 20,
+        "base_hits": 19,
+        "test_hits": 19
+      },
+      "15": {
+        "n": 20,
+        "base_hits": 20,
+        "test_hits": 20
+      },
+      "16": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "17": {
+        "n": 21,
+        "base_hits": 21,
+        "test_hits": 21
+      },
+      "18": {
+        "n": 20,
+        "base_hits": 20,
+        "test_hits": 20
+      },
+      "19": {
+        "n": 25,
+        "base_hits": 23,
+        "test_hits": 23
+      },
+      "2": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "20": {
+        "n": 20,
+        "base_hits": 17,
+        "test_hits": 17
+      },
+      "21": {
+        "n": 19,
+        "base_hits": 18,
+        "test_hits": 18
+      },
+      "22": {
+        "n": 19,
+        "base_hits": 18,
+        "test_hits": 18
+      },
+      "23": {
+        "n": 12,
+        "base_hits": 4,
+        "test_hits": 4
+      },
+      "24": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "25": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "26": {
+        "n": 18,
+        "base_hits": 2,
+        "test_hits": 2
+      },
+      "27": {
+        "n": 25,
+        "base_hits": 9,
+        "test_hits": 9
+      },
+      "28": {
+        "n": 20,
+        "base_hits": 11,
+        "test_hits": 11
+      },
+      "29": {
+        "n": 21,
+        "base_hits": 18,
+        "test_hits": 18
+      },
+      "3": {
+        "n": 17,
+        "base_hits": 17,
+        "test_hits": 17
+      },
+      "4": {
+        "n": 11,
+        "base_hits": 3,
+        "test_hits": 3
+      },
+      "5": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "6": {
+        "n": 23,
+        "base_hits": 12,
+        "test_hits": 12
+      },
+      "7": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "8": {
+        "n": 26,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "9": {
+        "n": 22,
+        "base_hits": 21,
+        "test_hits": 21
+      }
+    },
+    "hit30": 534,
+    "hit75": 423,
+    "empty": 30,
+    "boxes": 616
+  },
+  "kvasir": {
+    "n": 612,
+    "base_hits": 500,
+    "test_hits": 484,
+    "gained": 30,
+    "lost": 46,
+    "macro": 0.7519161205783064,
+    "groups": {
+      "1": {
+        "n": 25,
+        "base_hits": 19,
+        "test_hits": 18
+      },
+      "10": {
+        "n": 6,
+        "base_hits": 0,
+        "test_hits": 0
+      },
+      "11": {
+        "n": 22,
+        "base_hits": 15,
+        "test_hits": 14
+      },
+      "12": {
+        "n": 25,
+        "base_hits": 18,
+        "test_hits": 22
+      },
+      "13": {
+        "n": 25,
+        "base_hits": 20,
+        "test_hits": 18
+      },
+      "14": {
+        "n": 20,
+        "base_hits": 19,
+        "test_hits": 14
+      },
+      "15": {
+        "n": 20,
+        "base_hits": 20,
+        "test_hits": 19
+      },
+      "16": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "17": {
+        "n": 21,
+        "base_hits": 21,
+        "test_hits": 16
+      },
+      "18": {
+        "n": 20,
+        "base_hits": 20,
+        "test_hits": 17
+      },
+      "19": {
+        "n": 25,
+        "base_hits": 23,
+        "test_hits": 25
+      },
+      "2": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "20": {
+        "n": 20,
+        "base_hits": 17,
+        "test_hits": 18
+      },
+      "21": {
+        "n": 19,
+        "base_hits": 18,
+        "test_hits": 19
+      },
+      "22": {
+        "n": 19,
+        "base_hits": 18,
+        "test_hits": 18
+      },
+      "23": {
+        "n": 12,
+        "base_hits": 4,
+        "test_hits": 4
+      },
+      "24": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "25": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "26": {
+        "n": 18,
+        "base_hits": 2,
+        "test_hits": 13
+      },
+      "27": {
+        "n": 25,
+        "base_hits": 9,
+        "test_hits": 1
+      },
+      "28": {
+        "n": 20,
+        "base_hits": 11,
+        "test_hits": 7
+      },
+      "29": {
+        "n": 21,
+        "base_hits": 18,
+        "test_hits": 20
+      },
+      "3": {
+        "n": 17,
+        "base_hits": 17,
+        "test_hits": 15
+      },
+      "4": {
+        "n": 11,
+        "base_hits": 3,
+        "test_hits": 2
+      },
+      "5": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 21
+      },
+      "6": {
+        "n": 23,
+        "base_hits": 12,
+        "test_hits": 12
+      },
+      "7": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "8": {
+        "n": 26,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "9": {
+        "n": 22,
+        "base_hits": 21,
+        "test_hits": 21
+      }
+    },
+    "hit30": 520,
+    "hit75": 429,
+    "empty": 63,
+    "boxes": 571
+  },
+  "polypdb": {
+    "n": 612,
+    "base_hits": 500,
+    "test_hits": 519,
+    "gained": 38,
+    "lost": 19,
+    "macro": 0.8206966296710587,
+    "groups": {
+      "1": {
+        "n": 25,
+        "base_hits": 19,
+        "test_hits": 18
+      },
+      "10": {
+        "n": 6,
+        "base_hits": 0,
+        "test_hits": 3
+      },
+      "11": {
+        "n": 22,
+        "base_hits": 15,
+        "test_hits": 13
+      },
+      "12": {
+        "n": 25,
+        "base_hits": 18,
+        "test_hits": 25
+      },
+      "13": {
+        "n": 25,
+        "base_hits": 20,
+        "test_hits": 24
+      },
+      "14": {
+        "n": 20,
+        "base_hits": 19,
+        "test_hits": 20
+      },
+      "15": {
+        "n": 20,
+        "base_hits": 20,
+        "test_hits": 20
+      },
+      "16": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "17": {
+        "n": 21,
+        "base_hits": 21,
+        "test_hits": 20
+      },
+      "18": {
+        "n": 20,
+        "base_hits": 20,
+        "test_hits": 20
+      },
+      "19": {
+        "n": 25,
+        "base_hits": 23,
+        "test_hits": 25
+      },
+      "2": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "20": {
+        "n": 20,
+        "base_hits": 17,
+        "test_hits": 18
+      },
+      "21": {
+        "n": 19,
+        "base_hits": 18,
+        "test_hits": 17
+      },
+      "22": {
+        "n": 19,
+        "base_hits": 18,
+        "test_hits": 19
+      },
+      "23": {
+        "n": 12,
+        "base_hits": 4,
+        "test_hits": 5
+      },
+      "24": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "25": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "26": {
+        "n": 18,
+        "base_hits": 2,
+        "test_hits": 8
+      },
+      "27": {
+        "n": 25,
+        "base_hits": 9,
+        "test_hits": 2
+      },
+      "28": {
+        "n": 20,
+        "base_hits": 11,
+        "test_hits": 13
+      },
+      "29": {
+        "n": 21,
+        "base_hits": 18,
+        "test_hits": 20
+      },
+      "3": {
+        "n": 17,
+        "base_hits": 17,
+        "test_hits": 16
+      },
+      "4": {
+        "n": 11,
+        "base_hits": 3,
+        "test_hits": 3
+      },
+      "5": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "6": {
+        "n": 23,
+        "base_hits": 12,
+        "test_hits": 14
+      },
+      "7": {
+        "n": 25,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "8": {
+        "n": 26,
+        "base_hits": 25,
+        "test_hits": 25
+      },
+      "9": {
+        "n": 22,
+        "base_hits": 21,
+        "test_hits": 21
+      }
+    },
+    "hit30": 554,
+    "hit75": 451,
+    "empty": 10,
+    "boxes": 648
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "$defs": {
+    "MediaInput": {
+      "additionalProperties": false,
+      "properties": {
+        "media_id": {
+          "minLength": 1,
+          "title": "Media Id",
+          "type": "string"
+        },
+        "modality": {
+          "minLength": 1,
+          "title": "Modality",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "image_2d",
+            "volume_3d",
+            "volume_4d",
+            "series",
+            "whole_slide",
+            "waveform",
+            "cine"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "format": {
+          "minLength": 1,
+          "title": "Format",
+          "type": "string"
+        },
+        "uri": {
+          "minLength": 1,
+          "title": "Uri",
+          "type": "string"
+        },
+        "phase": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Phase"
+        },
+        "frame_number": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Frame Number"
+        },
+        "view": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "View"
+        },
+        "geometry": {
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Geometry"
+        }
+      },
+      "required": [
+        "media_id",
+        "modality",
+        "kind",
+        "format",
+        "uri"
+      ],
+      "title": "MediaInput",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.8",
+      "default": "0.8",
+      "enum": [
+        "0.8"
+      ],
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "question": {
+      "minLength": 1,
+      "title": "Question",
+      "type": "string"
+    },
+    "patient_note": {
+      "title": "Patient Note",
+      "type": "string"
+    },
+    "lang": {
+      "default": "en",
+      "enum": [
+        "en",
+        "zh"
+      ],
+      "title": "Lang",
+      "type": "string"
+    },
+    "query_origin": {
+      "default": "original",
+      "enum": [
+        "original",
+        "dataset_indicator_template",
+        "derived_template"
+      ],
+      "title": "Query Origin",
+      "type": "string"
+    },
+    "decision_time": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Decision Time"
+    },
+    "unit_convention": {
+      "default": "SI",
+      "enum": [
+        "SI",
+        "CN_METRIC"
+      ],
+      "title": "Unit Convention",
+      "type": "string"
+    },
+    "media": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/MediaInput"
+      },
+      "title": "Media",
+      "type": "array"
+    }
+  },
+  "required": [
+    "case_id",
+    "question",
+    "patient_note"
+  ],
+  "title": "CaseInput",
+  "type": "object"
+}

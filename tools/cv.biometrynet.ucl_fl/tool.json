@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.biometrynet.ucl_fl",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "biometrynet_ucl_fl",
+  "method": "BiometryNet-HRNet-W18-UCL-FL",
+  "aliases": [
+    "胎儿股骨长端点与长度",
+    "fetal femur length landmarks",
+    "biometrynet_ucl_fl"
+  ],
+  "description": "胎儿股骨长端点与长度 / fetal femur length landmarks",
+  "source": "https://github.com/surgical-vision/Multicentre-Fetal-Biometry",
+  "source_revision": "c1237b5ec10ba1e2939abfbee064aba1c8d31bd9",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "ucl_fl",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "fetal_femur_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "US",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "fetal_femur"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "biometrynet_ucl_fl",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

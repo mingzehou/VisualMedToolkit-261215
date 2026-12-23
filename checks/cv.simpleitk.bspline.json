@@ -1,0 +1,67 @@
+{
+  "asset_id": "cv.simpleitk.bspline",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.simpleitk.bspline",
+    "stdout": "{\"asset_id\": \"cv.simpleitk.bspline\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.0693,
+    "tree_rss_mib": 18.52
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.simpleitk.bspline --smoke",
+    "stdout": "{\"asset_id\": \"cv.simpleitk.bspline\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/image.nii.gz\", \"unit\": \"1\"}",
+    "seconds": 0.314,
+    "tree_rss_mib": 80.5
+  },
+  "output": {
+    "shape": [
+      79,
+      62,
+      53
+    ],
+    "mean": 31.921241760253906,
+    "std": 45.612876892089844
+  },
+  "relocated_audit": {
+    "shape_zyx": [
+      79,
+      62,
+      53
+    ],
+    "spacing_zyx_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "origin_lps_mm": [
+      20.0,
+      12.0,
+      8.0
+    ],
+    "direction_lps": [
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "params": {
+      "order": 3,
+      "spacing_target_mm": 1.0
+    },
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "ff80980f841953582b1f6f2815a1879ddfa62783",
+    "unit": "1",
+    "uri": "outputs/image.nii.gz",
+    "method": "bspline",
+    "sha256": "61469d69dedbbe2e7bd517bb088bb940ab0b3b6e7e71d69d6678b915ec6f938a",
+    "elapsed_s": 0.203
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

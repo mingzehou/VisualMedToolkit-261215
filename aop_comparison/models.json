@@ -1,0 +1,73 @@
+{
+  "b": {
+    "code": "../tools/cv.aopsam.aop_seg/vendor",
+    "weights": "../tools/cv.aopsam.aop_seg/weights/aopsam_vit_b.pth",
+    "side": 256,
+    "files": {
+      "../tools/cv.aopsam.aop_seg/vendor/cnn_embedding_modules/Muti_Scale/MSBranch.py": "3aa5ca54635ce575dbce40b6be89a335738a20c69acb68c775e17448bf651bb4",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/__init__.py": "5363fb9eae138caa8dad7efa8eb1793df8c76008e2ad27cc33519d45c851a002",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/automatic_mask_generator.py": "c2b7814681c043473b83f2b880f7bc4f99b0031c3beb16e1128b33782419b2fe",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/build_aopsam.py": "31c57edf779544be375b20d59fb2fce466da0b1f3decf232fac5dfd8fd0d1f28",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/modeling/__init__.py": "7615625c962f32c3de44e5f756ea28383ad2ac304c04ffd945c63e9a95f7c401",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/modeling/aopsam.py": "8f4348eb98f1701ba04c291f9d45f5d9a742050fd7c6fa7122908f743decbfb5",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/modeling/common.py": "27cb2d959d1ccb2d3949f61d5b740c98be5cbe59b40380bb415634ced243e29c",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/modeling/image_encoder.py": "3059b4ef8b6b6333aab8bed7cf3eae961be1fad7aec1e09e28d92a91a454aaa5",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/modeling/mask_decoder.py": "63fac0b8932c3754527f8f27ab7dedbe3cb48719007c2ea3bca07d93e3159d75",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/modeling/prompt_encoder.py": "106f7ef62c3196339eab3d722926b6f76bc572e5f14eb25dd8cbeb583b6a5421",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/modeling/transformer.py": "637effb53206c7d410a0034d35368e45b8cf59b99355653acfa2d90e81a5a265",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/utils/__init__.py": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/utils/amg.py": "5c10f8dd63facb642ff090f61426b35b3c6c3a07e72839595cb04d74828b1d39",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/utils/onnx.py": "b4410ac1dc9a7bb3a09827520fa08454f9b397608775e2fe4ebfb7c8dbb02666",
+      "../tools/cv.aopsam.aop_seg/vendor/models/segment_anything_aopsam/utils/transforms.py": "26a649f2bca8a4a24b4d56617487a9a54c4279e559b2b813c9de38f58a60107c",
+      "../tools/cv.aopsam.aop_seg/weights/aopsam_vit_b.pth": "f161e1d385e02124fb6173374c66b2b6e294c1f5a6fce7b19a9a8d634517383c"
+    }
+  },
+  "l": {
+    "code": "vit-l",
+    "weights": "weights/aopsam_vit_l.pth",
+    "side": 512,
+    "files": {
+      "vit-l/cnn_embedding_modules/Muti_Scale/MSBranch.py": "2c2ab4c69b44f2fd82763deae99ab41010be2834d19bfabceb4da1f8252b7059",
+      "vit-l/models/model_dict.py": "2cb7edc141adfca21050f659252d8fc0b1b07d530d4394d9d2dccdfcdeae9861",
+      "vit-l/models/segment_anything_aopsam/__init__.py": "26ebfddfaea94aafe546c4b390c3c15e1be4b2703eea2bea1ac8106c1c5bfb25",
+      "vit-l/models/segment_anything_aopsam/automatic_mask_generator.py": "c2b7814681c043473b83f2b880f7bc4f99b0031c3beb16e1128b33782419b2fe",
+      "vit-l/models/segment_anything_aopsam/build_aopsam.py": "552fc2031329f23ca674c1b3a3da2d13b4e4f488adffdea95bfb0965928f76ed",
+      "vit-l/models/segment_anything_aopsam/modeling/__init__.py": "7615625c962f32c3de44e5f756ea28383ad2ac304c04ffd945c63e9a95f7c401",
+      "vit-l/models/segment_anything_aopsam/modeling/aopsam.py": "fed8f9b90981a2151a21cb032650f366f9acee2fccca9909b1455b416e0cd735",
+      "vit-l/models/segment_anything_aopsam/modeling/common.py": "ab6773c8c5a9bdb92272c68f05da76f9f2bbf20a3b236d3a03233fff10933855",
+      "vit-l/models/segment_anything_aopsam/modeling/image_encoder.py": "27323daa3e9d5d725e76763f352dffea72af1b420311196e7b647215652b02e8",
+      "vit-l/models/segment_anything_aopsam/modeling/mask_decoder.py": "c6269ee479c5d3e8d36c6dafab4733a083064b06aaed1c1a351b8c9f9a73a0e3",
+      "vit-l/models/segment_anything_aopsam/modeling/prompt_encoder.py": "0c82136bd41282be939211465bc30d661eac0e6383710ecb90d04c3ec9e2fa47",
+      "vit-l/models/segment_anything_aopsam/modeling/transformer.py": "2e58b6d6c46e320be41c84753cab0abf4f4254b0de7797dd788282051b59ae64",
+      "vit-l/models/segment_anything_aopsam/utils/__init__.py": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "vit-l/models/segment_anything_aopsam/utils/amg.py": "5c10f8dd63facb642ff090f61426b35b3c6c3a07e72839595cb04d74828b1d39",
+      "vit-l/models/segment_anything_aopsam/utils/onnx.py": "b4410ac1dc9a7bb3a09827520fa08454f9b397608775e2fe4ebfb7c8dbb02666",
+      "vit-l/models/segment_anything_aopsam/utils/transforms.py": "26a649f2bca8a4a24b4d56617487a9a54c4279e559b2b813c9de38f58a60107c",
+      "weights/aopsam_vit_l.pth": "d52f973af71bb9608ce6f2a96d50b8d4b530295ca76d2af3e1af7f443204ae9c"
+    }
+  },
+  "h": {
+    "code": "vit-h",
+    "weights": "weights/aopsam_vit_h.pth",
+    "side": 512,
+    "files": {
+      "vit-h/cnn_embedding_modules/Muti_Scale/MSBranch.py": "67e1f8c137728263fc362f745dfc1cbf24ebde8562c6ecf38f134c26b53360d7",
+      "vit-h/models/model_dict.py": "a14d0e79b6c8edfef74e11e977dbd90ba2168f10bc368b4af6f27df504768e5b",
+      "vit-h/models/segment_anything_aopsam/__init__.py": "ed23bc32fce672be502236b29228a699eaac4bedf9653bfd0a47ebb75692ec92",
+      "vit-h/models/segment_anything_aopsam/automatic_mask_generator.py": "c2b7814681c043473b83f2b880f7bc4f99b0031c3beb16e1128b33782419b2fe",
+      "vit-h/models/segment_anything_aopsam/build_aopsam.py": "cc16bc08f323949a1c4ef2418c28e9ea0dd44ef611ce8d9003ef496ef91d4611",
+      "vit-h/models/segment_anything_aopsam/modeling/__init__.py": "7615625c962f32c3de44e5f756ea28383ad2ac304c04ffd945c63e9a95f7c401",
+      "vit-h/models/segment_anything_aopsam/modeling/aopsam.py": "3d2c32b38687baa4130061305a4a2a37038a49aaa35c865c3726bbb36481a4d9",
+      "vit-h/models/segment_anything_aopsam/modeling/common.py": "ab6773c8c5a9bdb92272c68f05da76f9f2bbf20a3b236d3a03233fff10933855",
+      "vit-h/models/segment_anything_aopsam/modeling/image_encoder.py": "27323daa3e9d5d725e76763f352dffea72af1b420311196e7b647215652b02e8",
+      "vit-h/models/segment_anything_aopsam/modeling/mask_decoder.py": "c6269ee479c5d3e8d36c6dafab4733a083064b06aaed1c1a351b8c9f9a73a0e3",
+      "vit-h/models/segment_anything_aopsam/modeling/prompt_encoder.py": "0c82136bd41282be939211465bc30d661eac0e6383710ecb90d04c3ec9e2fa47",
+      "vit-h/models/segment_anything_aopsam/modeling/transformer.py": "2e58b6d6c46e320be41c84753cab0abf4f4254b0de7797dd788282051b59ae64",
+      "vit-h/models/segment_anything_aopsam/utils/__init__.py": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "vit-h/models/segment_anything_aopsam/utils/amg.py": "5c10f8dd63facb642ff090f61426b35b3c6c3a07e72839595cb04d74828b1d39",
+      "vit-h/models/segment_anything_aopsam/utils/onnx.py": "b4410ac1dc9a7bb3a09827520fa08454f9b397608775e2fe4ebfb7c8dbb02666",
+      "vit-h/models/segment_anything_aopsam/utils/transforms.py": "26a649f2bca8a4a24b4d56617487a9a54c4279e559b2b813c9de38f58a60107c",
+      "weights/aopsam_vit_h.pth": "4643f9a35e57b507da87c5eeabe7ef2e2e0a6f8e5168b4d2945d70242c43e151"
+    }
+  }
+}

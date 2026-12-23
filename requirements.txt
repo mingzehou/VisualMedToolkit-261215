@@ -1,0 +1,13 @@
+Pillow==12.2.0
+PyYAML==6.0.3
+SimpleITK==2.5.8
+einops==0.8.2
+jsonschema==4.26.0
+numpy==2.4.6
+onnxruntime==1.26.0
+opencv-python==4.13.0.92
+psutil==7.2.2
+torch==2.12.0
+torchvision==0.27.0
+ultralytics==8.4.226
+yacs==0.1.8

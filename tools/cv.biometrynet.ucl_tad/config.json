@@ -1,0 +1,23 @@
+{
+  "op": "ucl_tad",
+  "revision": "c1237b5ec10ba1e2939abfbee064aba1c8d31bd9",
+  "slots": {
+    "image": {
+      "modality": "US",
+      "kind": "image_2d",
+      "formats": [
+        "png",
+        "jpeg"
+      ],
+      "view": "fetal_abdomen"
+    }
+  },
+  "product": "landmarks.json",
+  "files": {
+    "vendor/core/evaluation.py": "2413cde206914148d43d20c3fd8f45537f989dc73021e6e6d0af3b234c640827",
+    "vendor/hrnet.py": "ee080ccf252a314da41c8e1b7a73f1d833437d4f933d840a5f462b5aee6315df",
+    "vendor/model.yaml": "0a9445c9e52f05c25041600fdd8c74a719e48760e81c7be0149e5d5f558f4a7e",
+    "vendor/utils/transforms.py": "ad936653fddf2414573fcc2afc0e3cbe7ee68a3977cda76832288d53e3e8762f",
+    "weights/final_state.pth": "5f7c275498d3eff01ece561ecde415fb399c1627b0ddb71594a07429d0dc4ee6"
+  }
+}

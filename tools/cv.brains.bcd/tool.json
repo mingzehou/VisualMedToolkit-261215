@@ -1,0 +1,44 @@
+{
+  "asset_id": "cv.brains.bcd",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "brains_bcd",
+  "method": "BRAINSConstellationDetector-T1",
+  "aliases": [
+    "三维 T1 头颅 MRI 解剖关键点",
+    "T1 MRI constellation landmarks",
+    "brains_bcd"
+  ],
+  "description": "三维 T1 头颅 MRI 解剖关键点 / T1 MRI constellation landmarks",
+  "source": "https://github.com/BRAINSia/BRAINSTools",
+  "source_revision": "53c8ab292a19f5648865d3f269c68a3e98f13343",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "bcd",
+  "timeout_seconds": 180,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "whole_head_t1w_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "MRI",
+        "kind": "volume_3d",
+        "formats": [
+          "nifti"
+        ],
+        "view": "whole_head_t1w"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "brains_bcd",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

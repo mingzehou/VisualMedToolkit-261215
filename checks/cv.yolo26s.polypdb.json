@@ -1,0 +1,37 @@
+{
+  "asset_id": "cv.yolo26s.polypdb",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.polypdb",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.polypdb\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1488,
+    "tree_rss_mib": 19.73
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.polypdb --smoke",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.polypdb\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/boxes.json\", \"unit\": \"1\"}",
+    "seconds": 5.1908,
+    "tree_rss_mib": 473.05
+  },
+  "output": {
+    "count": 0,
+    "classes": []
+  },
+  "relocated_audit": {
+    "count": 0,
+    "shape_yx": [
+      288,
+      384
+    ],
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "d805183547893545a53d68c917fa613818f5b7f3",
+    "unit": "1",
+    "uri": "outputs/boxes.json",
+    "method": "polypdb",
+    "sha256": "89299608c75fcd1585e6dc53571107381317c2ff27ccfeef802f56ac227dcc3c",
+    "elapsed_s": 5.016
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

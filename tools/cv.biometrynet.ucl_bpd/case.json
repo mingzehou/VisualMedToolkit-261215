@@ -1,0 +1,26 @@
+{
+  "case_id": "ucl_bpd-demo",
+  "question": "请输出胎儿双顶径端点与长度。",
+  "patient_note": "",
+  "lang": "zh",
+  "media": [
+    {
+      "media_id": "image-1",
+      "uri": "inputs/image.jpeg",
+      "modality": "US",
+      "kind": "image_2d",
+      "format": "jpeg",
+      "geometry": {
+        "shape": [
+          852,
+          1136
+        ],
+        "spacing_mm": [
+          0.15017667844523006,
+          0.15017667844523006
+        ]
+      },
+      "view": "fetal_head"
+    }
+  ]
+}

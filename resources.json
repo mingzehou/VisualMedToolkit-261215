@@ -1,0 +1,325 @@
+{
+  "cv.aopsam.aop_seg": [
+    {
+      "path": "vendor/cnn_embedding_modules/Muti_Scale/MSBranch.py",
+      "size": 3852,
+      "sha256": "3aa5ca54635ce575dbce40b6be89a335738a20c69acb68c775e17448bf651bb4"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/__init__.py",
+      "size": 361,
+      "sha256": "5363fb9eae138caa8dad7efa8eb1793df8c76008e2ad27cc33519d45c851a002"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/automatic_mask_generator.py",
+      "size": 15073,
+      "sha256": "c2b7814681c043473b83f2b880f7bc4f99b0031c3beb16e1128b33782419b2fe"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/build_aopsam.py",
+      "size": 3520,
+      "sha256": "31c57edf779544be375b20d59fb2fce466da0b1f3decf232fac5dfd8fd0d1f28"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/modeling/__init__.py",
+      "size": 391,
+      "sha256": "7615625c962f32c3de44e5f756ea28383ad2ac304c04ffd945c63e9a95f7c401"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/modeling/aopsam.py",
+      "size": 9043,
+      "sha256": "8f4348eb98f1701ba04c291f9d45f5d9a742050fd7c6fa7122908f743decbfb5"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/modeling/common.py",
+      "size": 1587,
+      "sha256": "27cb2d959d1ccb2d3949f61d5b740c98be5cbe59b40380bb415634ced243e29c"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/modeling/image_encoder.py",
+      "size": 19840,
+      "sha256": "3059b4ef8b6b6333aab8bed7cf3eae961be1fad7aec1e09e28d92a91a454aaa5"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/modeling/mask_decoder.py",
+      "size": 7204,
+      "sha256": "63fac0b8932c3754527f8f27ab7dedbe3cb48719007c2ea3bca07d93e3159d75"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/modeling/prompt_encoder.py",
+      "size": 8733,
+      "sha256": "106f7ef62c3196339eab3d722926b6f76bc572e5f14eb25dd8cbeb583b6a5421"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/modeling/transformer.py",
+      "size": 8833,
+      "sha256": "637effb53206c7d410a0034d35368e45b8cf59b99355653acfa2d90e81a5a265"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/utils/__init__.py",
+      "size": 197,
+      "sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/utils/amg.py",
+      "size": 12712,
+      "sha256": "5c10f8dd63facb642ff090f61426b35b3c6c3a07e72839595cb04d74828b1d39"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/utils/onnx.py",
+      "size": 5812,
+      "sha256": "b4410ac1dc9a7bb3a09827520fa08454f9b397608775e2fe4ebfb7c8dbb02666"
+    },
+    {
+      "path": "vendor/models/segment_anything_aopsam/utils/transforms.py",
+      "size": 3972,
+      "sha256": "26a649f2bca8a4a24b4d56617487a9a54c4279e559b2b813c9de38f58a60107c"
+    },
+    {
+      "path": "weights/aopsam_vit_b.pth",
+      "size": 612429450,
+      "sha256": "f161e1d385e02124fb6173374c66b2b6e294c1f5a6fce7b19a9a8d634517383c"
+    }
+  ],
+  "cv.biometrynet.ucl_apad": [
+    {
+      "path": "vendor/core/evaluation.py",
+      "size": 7801,
+      "sha256": "2413cde206914148d43d20c3fd8f45537f989dc73021e6e6d0af3b234c640827"
+    },
+    {
+      "path": "vendor/hrnet.py",
+      "size": 20332,
+      "sha256": "ee080ccf252a314da41c8e1b7a73f1d833437d4f933d840a5f462b5aee6315df"
+    },
+    {
+      "path": "vendor/model.yaml",
+      "size": 1440,
+      "sha256": "082c0e4f1a64fe2e366267a5cf2e7468b4351b285a1971f935f73f62d6a25636"
+    },
+    {
+      "path": "vendor/utils/transforms.py",
+      "size": 12639,
+      "sha256": "ad936653fddf2414573fcc2afc0e3cbe7ee68a3977cda76832288d53e3e8762f"
+    },
+    {
+      "path": "weights/final_state.pth",
+      "size": 39308586,
+      "sha256": "359e3340da8fa76a311e150eed973ed66f29718d22e8c41495b5efe121a38048"
+    }
+  ],
+  "cv.biometrynet.ucl_bpd": [
+    {
+      "path": "vendor/core/evaluation.py",
+      "size": 7801,
+      "sha256": "2413cde206914148d43d20c3fd8f45537f989dc73021e6e6d0af3b234c640827"
+    },
+    {
+      "path": "vendor/hrnet.py",
+      "size": 20332,
+      "sha256": "ee080ccf252a314da41c8e1b7a73f1d833437d4f933d840a5f462b5aee6315df"
+    },
+    {
+      "path": "vendor/model.yaml",
+      "size": 1428,
+      "sha256": "43b28be153e6ec3cb5b2bf75dc78b3b07227a34e4aece1170e7388b57a880179"
+    },
+    {
+      "path": "vendor/utils/transforms.py",
+      "size": 12639,
+      "sha256": "ad936653fddf2414573fcc2afc0e3cbe7ee68a3977cda76832288d53e3e8762f"
+    },
+    {
+      "path": "weights/final_state.pth",
+      "size": 39308586,
+      "sha256": "1b61b0182fc1d7906706b3c0262ff951250208825c048565a7a5aac36b23bc64"
+    }
+  ],
+  "cv.biometrynet.ucl_fl": [
+    {
+      "path": "vendor/core/evaluation.py",
+      "size": 7801,
+      "sha256": "2413cde206914148d43d20c3fd8f45537f989dc73021e6e6d0af3b234c640827"
+    },
+    {
+      "path": "vendor/hrnet.py",
+      "size": 20332,
+      "sha256": "ee080ccf252a314da41c8e1b7a73f1d833437d4f933d840a5f462b5aee6315df"
+    },
+    {
+      "path": "vendor/model.yaml",
+      "size": 1430,
+      "sha256": "45972d4b811c969b9a86400400d5f914ab4e57385585d4815fec6406938088c2"
+    },
+    {
+      "path": "vendor/utils/transforms.py",
+      "size": 12639,
+      "sha256": "ad936653fddf2414573fcc2afc0e3cbe7ee68a3977cda76832288d53e3e8762f"
+    },
+    {
+      "path": "weights/final_state.pth",
+      "size": 39308586,
+      "sha256": "be2dee7854116d933782503c48f30e2e42ad5db77f98d27822acce41074e522a"
+    }
+  ],
+  "cv.biometrynet.ucl_ofd": [
+    {
+      "path": "vendor/core/evaluation.py",
+      "size": 7801,
+      "sha256": "2413cde206914148d43d20c3fd8f45537f989dc73021e6e6d0af3b234c640827"
+    },
+    {
+      "path": "vendor/hrnet.py",
+      "size": 20332,
+      "sha256": "ee080ccf252a314da41c8e1b7a73f1d833437d4f933d840a5f462b5aee6315df"
+    },
+    {
+      "path": "vendor/model.yaml",
+      "size": 1428,
+      "sha256": "61a9b133b60c08ee915dcf537a321401f44263674431ec53a4b87a5dc4d45c6b"
+    },
+    {
+      "path": "vendor/utils/transforms.py",
+      "size": 12639,
+      "sha256": "ad936653fddf2414573fcc2afc0e3cbe7ee68a3977cda76832288d53e3e8762f"
+    },
+    {
+      "path": "weights/final_state.pth",
+      "size": 39308586,
+      "sha256": "8af666980513cea4b45a451bca39bbeb6e7a69cf85524a0ca2a4561ed5090325"
+    }
+  ],
+  "cv.biometrynet.ucl_tad": [
+    {
+      "path": "vendor/core/evaluation.py",
+      "size": 7801,
+      "sha256": "2413cde206914148d43d20c3fd8f45537f989dc73021e6e6d0af3b234c640827"
+    },
+    {
+      "path": "vendor/hrnet.py",
+      "size": 20332,
+      "sha256": "ee080ccf252a314da41c8e1b7a73f1d833437d4f933d840a5f462b5aee6315df"
+    },
+    {
+      "path": "vendor/model.yaml",
+      "size": 1439,
+      "sha256": "0a9445c9e52f05c25041600fdd8c74a719e48760e81c7be0149e5d5f558f4a7e"
+    },
+    {
+      "path": "vendor/utils/transforms.py",
+      "size": 12639,
+      "sha256": "ad936653fddf2414573fcc2afc0e3cbe7ee68a3977cda76832288d53e3e8762f"
+    },
+    {
+      "path": "weights/final_state.pth",
+      "size": 39308586,
+      "sha256": "5f7c275498d3eff01ece561ecde415fb399c1627b0ddb71594a07429d0dc4ee6"
+    }
+  ],
+  "cv.brains.bcd": [
+    {
+      "path": "bin/BCD.exe",
+      "size": 21144576,
+      "sha256": "3e3f9ed77018b18a6972f6af153150072f28c599f6c8b8644f6824fbaef45d79"
+    },
+    {
+      "path": "bin/libwinpthread-1.dll",
+      "size": 73308,
+      "sha256": "94a9a4e2fe27b4bc827a4b209e9deb4cc3dc34bc025df06b849144f9d4c588f8"
+    },
+    {
+      "path": "bin/libz-1.dll",
+      "size": 148154,
+      "sha256": "934103c50623302548a1cf66fbc22f0029e4eb4556343252a505e2fc005e835f"
+    },
+    {
+      "path": "build/CMakeLists.txt",
+      "size": 1145,
+      "sha256": "672baa93a3c4e7388d229503e4679a03d406a1c3efbba46a975f2d8bfbaa21ca"
+    },
+    {
+      "path": "build/main.cxx",
+      "size": 927,
+      "sha256": "8aa8d52a4fcd94b44a4bf5f5d637588528e142be9141fe3360aec04f0c1ed7c8"
+    },
+    {
+      "path": "build/patch_itk.py",
+      "size": 558,
+      "sha256": "8121367f99862c81270188749473eb1037dc5b1881c6ebc5e100ec8ed58114f1"
+    },
+    {
+      "path": "build/prepare.py",
+      "size": 1208,
+      "sha256": "619c2486469626862f28cefbc01f6e5be006a41c1de8e8d8e881b8798545928c"
+    },
+    {
+      "path": "weights/LLSModel_50Lmks.h5",
+      "size": 141664,
+      "sha256": "71b679ecefc79d53650c9132f6a3e511cfd6b1d7bcc34dd986fa890c9c092ea9"
+    },
+    {
+      "path": "weights/T1_50Lmks.mdl",
+      "size": 5420767,
+      "sha256": "2f8d2f7403e593f4fbd72452ce607f8696ccda16cd4cd4cf744cdf60b4ed067b"
+    }
+  ],
+  "cv.laborview.labor_plane": [
+    {
+      "path": "weights/laborview_mobilevit.onnx",
+      "size": 21930780,
+      "sha256": "8ca2d767d35b435ad95bb073302db739c9d30a722660b16302a3347a4ae52742"
+    }
+  ],
+  "cv.laborview.labor_seg": [
+    {
+      "path": "weights/laborview_mobilevit.onnx",
+      "size": 21930780,
+      "sha256": "8ca2d767d35b435ad95bb073302db739c9d30a722660b16302a3347a4ae52742"
+    }
+  ],
+  "cv.simpleitk.bspline": [],
+  "cv.simpleitk.diffusion": [],
+  "cv.simpleitk.n4": [],
+  "cv.yolo26s.cardiac": [
+    {
+      "path": "weights/best.pt",
+      "size": 20322366,
+      "sha256": "8ab1fdd0c0079fc871cf4fac389edc48d93f96028d53d84904513eb18bb1d534"
+    }
+  ],
+  "cv.yolo26s.dental": [
+    {
+      "path": "weights/best.onnx",
+      "size": 38059497,
+      "sha256": "ecb21fab8b366b0331211cf3640f951890c21901aec5e015793c9bb47f39fcd4"
+    }
+  ],
+  "cv.yolo26s.knee": [
+    {
+      "path": "weights/best.onnx",
+      "size": 38054583,
+      "sha256": "99552cc5dd944afa54a5f8d836b76709f0035204ac00181d7246a15b024d1b30"
+    }
+  ],
+  "cv.yolo26s.kvasir": [
+    {
+      "path": "weights/best.pt",
+      "size": 20348335,
+      "sha256": "4d81fbb74b276bbf6692b70597928d15c00b8b253378251ab9ad969d7a32b08c"
+    }
+  ],
+  "cv.yolo26s.polyp": [
+    {
+      "path": "weights/best.pt",
+      "size": 20340463,
+      "sha256": "1862e9829cc88a241cdfc9d8c0f5058361b0b5f526504e67dc4798e40e1da368"
+    }
+  ],
+  "cv.yolo26s.polypdb": [
+    {
+      "path": "weights/best.pt",
+      "size": 20337775,
+      "sha256": "f7c7b4787890a4d9863eae6aba2707fb83382ba570fe5ebf47186f964336446b"
+    }
+  ]
+}

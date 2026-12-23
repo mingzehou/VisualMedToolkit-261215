@@ -1,0 +1,37 @@
+{
+  "asset_id": "cv.yolo26s.kvasir",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.kvasir",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.kvasir\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.106,
+    "tree_rss_mib": 20.73
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.kvasir --smoke",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.kvasir\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/boxes.json\", \"unit\": \"1\"}",
+    "seconds": 4.5755,
+    "tree_rss_mib": 468.4
+  },
+  "output": {
+    "count": 0,
+    "classes": []
+  },
+  "relocated_audit": {
+    "count": 0,
+    "shape_yx": [
+      288,
+      384
+    ],
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "d805183547893545a53d68c917fa613818f5b7f3",
+    "unit": "1",
+    "uri": "outputs/boxes.json",
+    "method": "kvasir",
+    "sha256": "89299608c75fcd1585e6dc53571107381317c2ff27ccfeef802f56ac227dcc3c",
+    "elapsed_s": 5.078
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

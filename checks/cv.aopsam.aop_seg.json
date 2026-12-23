@@ -1,0 +1,40 @@
+{
+  "asset_id": "cv.aopsam.aop_seg",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.aopsam.aop_seg",
+    "stdout": "{\"asset_id\": \"cv.aopsam.aop_seg\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1423,
+    "tree_rss_mib": 20.84
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.aopsam.aop_seg --smoke",
+    "stdout": "{\"asset_id\": \"cv.aopsam.aop_seg\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/mask.png\", \"unit\": \"1\"}",
+    "seconds": 7.1059,
+    "tree_rss_mib": 1516.03
+  },
+  "output": {
+    "histogram": [
+      43306,
+      2936,
+      19294
+    ]
+  },
+  "relocated_audit": {
+    "counts": [
+      43306,
+      2936,
+      19294
+    ],
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "1b7c30d01b4e92ec6c52e0521a7128e6317b605b",
+    "unit": "1",
+    "uri": "outputs/mask.png",
+    "method": "aop_seg",
+    "sha256": "f174c2b5d78f067b3ec7ed2d5e4bf7a3c2bb36ef64259471ef2367615e36de13",
+    "elapsed_s": 5.766
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

@@ -1,0 +1,26 @@
+{
+  "op": "bcd",
+  "revision": "53c8ab292a19f5648865d3f269c68a3e98f13343",
+  "slots": {
+    "image": {
+      "modality": "MRI",
+      "kind": "volume_3d",
+      "formats": [
+        "nifti"
+      ],
+      "view": "whole_head_t1w"
+    }
+  },
+  "product": "points.json",
+  "files": {
+    "bin/BCD.exe": "3e3f9ed77018b18a6972f6af153150072f28c599f6c8b8644f6824fbaef45d79",
+    "bin/libwinpthread-1.dll": "94a9a4e2fe27b4bc827a4b209e9deb4cc3dc34bc025df06b849144f9d4c588f8",
+    "bin/libz-1.dll": "934103c50623302548a1cf66fbc22f0029e4eb4556343252a505e2fc005e835f",
+    "build/CMakeLists.txt": "672baa93a3c4e7388d229503e4679a03d406a1c3efbba46a975f2d8bfbaa21ca",
+    "build/main.cxx": "8aa8d52a4fcd94b44a4bf5f5d637588528e142be9141fe3360aec04f0c1ed7c8",
+    "build/patch_itk.py": "8121367f99862c81270188749473eb1037dc5b1881c6ebc5e100ec8ed58114f1",
+    "build/prepare.py": "619c2486469626862f28cefbc01f6e5be006a41c1de8e8d8e881b8798545928c",
+    "weights/LLSModel_50Lmks.h5": "71b679ecefc79d53650c9132f6a3e511cfd6b1d7bcc34dd986fa890c9c092ea9",
+    "weights/T1_50Lmks.mdl": "2f8d2f7403e593f4fbd72452ce607f8696ccda16cd4cd4cf744cdf60b4ed067b"
+  }
+}

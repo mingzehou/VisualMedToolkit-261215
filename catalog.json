@@ -1,0 +1,182 @@
+[
+  {
+    "id": "cv.aopsam.aop_seg",
+    "title": "AoP-SAM 产时耻骨联合与胎头掩膜",
+    "metric": "aopsam_aop_seg",
+    "sample": "inputs/image.png",
+    "output": "outputs/mask.png",
+    "weight_bytes": 612429450,
+    "smoke_s": 7.1059,
+    "rss_mib": 1516.03
+  },
+  {
+    "id": "cv.biometrynet.ucl_apad",
+    "title": "胎儿腹前后径端点与长度",
+    "metric": "biometrynet_ucl_apad",
+    "sample": "inputs/image.jpeg",
+    "output": "outputs/landmarks.json",
+    "weight_bytes": 39308586,
+    "smoke_s": 2.2112,
+    "rss_mib": 335.29
+  },
+  {
+    "id": "cv.biometrynet.ucl_bpd",
+    "title": "胎儿双顶径端点与长度",
+    "metric": "biometrynet_ucl_bpd",
+    "sample": "inputs/image.jpeg",
+    "output": "outputs/landmarks.json",
+    "weight_bytes": 39308586,
+    "smoke_s": 2.184,
+    "rss_mib": 336.63
+  },
+  {
+    "id": "cv.biometrynet.ucl_fl",
+    "title": "胎儿股骨长端点与长度",
+    "metric": "biometrynet_ucl_fl",
+    "sample": "inputs/image.jpeg",
+    "output": "outputs/landmarks.json",
+    "weight_bytes": 39308586,
+    "smoke_s": 2.1955,
+    "rss_mib": 336.05
+  },
+  {
+    "id": "cv.biometrynet.ucl_ofd",
+    "title": "胎儿枕额径端点与长度",
+    "metric": "biometrynet_ucl_ofd",
+    "sample": "inputs/image.jpeg",
+    "output": "outputs/landmarks.json",
+    "weight_bytes": 39308586,
+    "smoke_s": 2.1573,
+    "rss_mib": 336.12
+  },
+  {
+    "id": "cv.biometrynet.ucl_tad",
+    "title": "胎儿腹横径端点与长度",
+    "metric": "biometrynet_ucl_tad",
+    "sample": "inputs/image.jpeg",
+    "output": "outputs/landmarks.json",
+    "weight_bytes": 39308586,
+    "smoke_s": 2.1457,
+    "rss_mib": 335.36
+  },
+  {
+    "id": "cv.brains.bcd",
+    "title": "三维 T1 头颅 MRI 解剖关键点",
+    "metric": "brains_bcd",
+    "sample": "inputs/image.nii.gz",
+    "output": "outputs/points.json",
+    "weight_bytes": 5562431,
+    "smoke_s": 39.3697,
+    "rss_mib": 611.24
+  },
+  {
+    "id": "cv.laborview.labor_plane",
+    "title": "LaborView 切面二分类原始编号",
+    "metric": "laborview_labor_plane",
+    "sample": "inputs/image.png",
+    "output": "outputs/plane.json",
+    "weight_bytes": 21930780,
+    "smoke_s": 0.5368,
+    "rss_mib": 111.49
+  },
+  {
+    "id": "cv.laborview.labor_seg",
+    "title": "LaborView 产时耻骨联合与胎头掩膜",
+    "metric": "laborview_labor_seg",
+    "sample": "inputs/image.png",
+    "output": "outputs/mask.png",
+    "weight_bytes": 21930780,
+    "smoke_s": 0.5265,
+    "rss_mib": 137.92
+  },
+  {
+    "id": "cv.simpleitk.bspline",
+    "title": "MRI 三次 B 样条等距重采样图",
+    "metric": "simpleitk_bspline",
+    "sample": "inputs/image.nii.gz",
+    "output": "outputs/image.nii.gz",
+    "weight_bytes": 0,
+    "smoke_s": 0.3783,
+    "rss_mib": 82.52
+  },
+  {
+    "id": "cv.simpleitk.diffusion",
+    "title": "MRI 曲率各向异性扩散去噪图",
+    "metric": "simpleitk_diffusion",
+    "sample": "inputs/image.nii.gz",
+    "output": "outputs/image.nii.gz",
+    "weight_bytes": 0,
+    "smoke_s": 0.3644,
+    "rss_mib": 80.59
+  },
+  {
+    "id": "cv.simpleitk.n4",
+    "title": "MRI N4 偏置场校正图",
+    "metric": "simpleitk_n4",
+    "sample": "inputs/image.nii.gz",
+    "output": "outputs/image.nii.gz",
+    "weight_bytes": 0,
+    "smoke_s": 1.17,
+    "rss_mib": 84.99
+  },
+  {
+    "id": "cv.yolo26s.cardiac",
+    "title": "心脏短轴 MRI 全心和左室检测框",
+    "metric": "yolo26s_cardiac",
+    "sample": "inputs/image.png",
+    "output": "outputs/boxes.json",
+    "weight_bytes": 20322366,
+    "smoke_s": 3.9122,
+    "rss_mib": 478.0
+  },
+  {
+    "id": "cv.yolo26s.dental",
+    "title": "全景牙片四类检测框",
+    "metric": "yolo26s_dental",
+    "sample": "inputs/image.png",
+    "output": "outputs/boxes.json",
+    "weight_bytes": 38059497,
+    "smoke_s": 0.7364,
+    "rss_mib": 196.2
+  },
+  {
+    "id": "cv.yolo26s.knee",
+    "title": "膝片 ACL 标注区域检测框",
+    "metric": "yolo26s_knee",
+    "sample": "inputs/image.jpeg",
+    "output": "outputs/boxes.json",
+    "weight_bytes": 38054583,
+    "smoke_s": 0.7561,
+    "rss_mib": 198.24
+  },
+  {
+    "id": "cv.yolo26s.kvasir",
+    "title": "Kvasir 训练的白光内镜息肉框",
+    "metric": "yolo26s_kvasir",
+    "sample": "inputs/image.png",
+    "output": "outputs/boxes.json",
+    "weight_bytes": 20348335,
+    "smoke_s": 4.5755,
+    "rss_mib": 468.4
+  },
+  {
+    "id": "cv.yolo26s.polyp",
+    "title": "白光内镜息肉检测框",
+    "metric": "yolo26s_polyp",
+    "sample": "inputs/image.png",
+    "output": "outputs/boxes.json",
+    "weight_bytes": 20340463,
+    "smoke_s": 3.7323,
+    "rss_mib": 467.93
+  },
+  {
+    "id": "cv.yolo26s.polypdb",
+    "title": "PolypDB 训练的白光内镜息肉框",
+    "metric": "yolo26s_polypdb",
+    "sample": "inputs/image.png",
+    "output": "outputs/boxes.json",
+    "weight_bytes": 20337775,
+    "smoke_s": 5.1908,
+    "rss_mib": 473.05
+  }
+]

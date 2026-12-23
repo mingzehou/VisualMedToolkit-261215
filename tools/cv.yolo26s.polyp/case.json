@@ -1,0 +1,22 @@
+{
+  "case_id": "polyp-demo",
+  "question": "请输出白光内镜息肉检测框。",
+  "patient_note": "",
+  "lang": "zh",
+  "media": [
+    {
+      "media_id": "image-1",
+      "uri": "inputs/image.png",
+      "modality": "ENDO",
+      "kind": "image_2d",
+      "format": "png",
+      "geometry": {
+        "shape": [
+          288,
+          384
+        ]
+      },
+      "view": "colonoscopy_wli"
+    }
+  ]
+}

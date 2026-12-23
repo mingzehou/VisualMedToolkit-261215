@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.biometrynet.ucl_tad",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "biometrynet_ucl_tad",
+  "method": "BiometryNet-HRNet-W18-UCL-TAD",
+  "aliases": [
+    "胎儿腹横径端点与长度",
+    "fetal transverse abdominal diameter landmarks",
+    "biometrynet_ucl_tad"
+  ],
+  "description": "胎儿腹横径端点与长度 / fetal transverse abdominal diameter landmarks",
+  "source": "https://github.com/surgical-vision/Multicentre-Fetal-Biometry",
+  "source_revision": "c1237b5ec10ba1e2939abfbee064aba1c8d31bd9",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "ucl_tad",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "fetal_abdomen_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "US",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "fetal_abdomen"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "biometrynet_ucl_tad",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

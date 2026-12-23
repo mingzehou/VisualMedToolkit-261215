@@ -1,0 +1,44 @@
+{
+  "asset_id": "cv.simpleitk.bspline",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "simpleitk_bspline",
+  "method": "simpleitk-bspline",
+  "aliases": [
+    "MRI 三次 B 样条等距重采样图",
+    "B-spline isotropic MRI",
+    "simpleitk_bspline"
+  ],
+  "description": "MRI 三次 B 样条等距重采样图 / B-spline isotropic MRI",
+  "source": "https://github.com/SimpleITK/SimpleITK",
+  "source_revision": "ff80980f841953582b1f6f2815a1879ddfa62783",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "bspline",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "structural_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "MRI",
+        "kind": "volume_3d",
+        "formats": [
+          "nifti"
+        ],
+        "view": "structural"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "simpleitk_bspline",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

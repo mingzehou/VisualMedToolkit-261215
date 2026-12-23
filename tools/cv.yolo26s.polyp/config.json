@@ -1,0 +1,19 @@
+{
+  "op": "polyp",
+  "revision": "d805183547893545a53d68c917fa613818f5b7f3",
+  "slots": {
+    "image": {
+      "modality": "ENDO",
+      "kind": "image_2d",
+      "formats": [
+        "png",
+        "jpeg"
+      ],
+      "view": "colonoscopy_wli"
+    }
+  },
+  "product": "boxes.json",
+  "files": {
+    "weights/best.pt": "1862e9829cc88a241cdfc9d8c0f5058361b0b5f526504e67dc4798e40e1da368"
+  }
+}

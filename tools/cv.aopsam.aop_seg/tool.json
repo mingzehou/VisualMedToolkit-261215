@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.aopsam.aop_seg",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "aopsam_aop_seg",
+  "method": "AoP-SAM-ViT-B",
+  "aliases": [
+    "AoP-SAM 产时耻骨联合与胎头掩膜",
+    "AoP-SAM intrapartum mask",
+    "aopsam_aop_seg"
+  ],
+  "description": "AoP-SAM 产时耻骨联合与胎头掩膜 / AoP-SAM intrapartum mask",
+  "source": "https://github.com/maskoffs/AoP-SAM",
+  "source_revision": "1b7c30d01b4e92ec6c52e0521a7128e6317b605b",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "aop_seg",
+  "timeout_seconds": 180,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "intrapartum_midsagittal_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "US",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "intrapartum_midsagittal"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "aopsam_aop_seg",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

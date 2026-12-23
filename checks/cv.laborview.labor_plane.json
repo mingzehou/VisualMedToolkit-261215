@@ -1,0 +1,34 @@
+{
+  "asset_id": "cv.laborview.labor_plane",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.laborview.labor_plane",
+    "stdout": "{\"asset_id\": \"cv.laborview.labor_plane\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.0683,
+    "tree_rss_mib": 17.29
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.laborview.labor_plane --smoke",
+    "stdout": "{\"asset_id\": \"cv.laborview.labor_plane\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/plane.json\", \"unit\": \"1\"}",
+    "seconds": 0.5029,
+    "tree_rss_mib": 133.94
+  },
+  "output": {
+    "plane_id": 0,
+    "clinical_label": null
+  },
+  "relocated_audit": {
+    "plane_id": 0,
+    "clinical_label": null,
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "d89e495e0f224b06250fed66da9913785bf5b874",
+    "unit": "1",
+    "uri": "outputs/plane.json",
+    "method": "labor_plane",
+    "sha256": "5d14050e6471a7ddaf148958f16ff6dffee3570b3520943c85447d774c0d6c53",
+    "elapsed_s": 0.344
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

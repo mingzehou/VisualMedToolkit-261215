@@ -1,0 +1,19 @@
+{
+  "op": "kvasir",
+  "revision": "d805183547893545a53d68c917fa613818f5b7f3",
+  "slots": {
+    "image": {
+      "modality": "ENDO",
+      "kind": "image_2d",
+      "formats": [
+        "png",
+        "jpeg"
+      ],
+      "view": "colonoscopy_wli"
+    }
+  },
+  "product": "boxes.json",
+  "files": {
+    "weights/best.pt": "4d81fbb74b276bbf6692b70597928d15c00b8b253378251ab9ad969d7a32b08c"
+  }
+}

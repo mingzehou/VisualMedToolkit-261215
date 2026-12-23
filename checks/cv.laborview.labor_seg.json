@@ -1,0 +1,42 @@
+{
+  "asset_id": "cv.laborview.labor_seg",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.laborview.labor_seg",
+    "stdout": "{\"asset_id\": \"cv.laborview.labor_seg\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.0691,
+    "tree_rss_mib": 18.65
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.laborview.labor_seg --smoke",
+    "stdout": "{\"asset_id\": \"cv.laborview.labor_seg\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/mask.png\", \"unit\": \"1\"}",
+    "seconds": 0.4352,
+    "tree_rss_mib": 134.21
+  },
+  "output": {
+    "histogram": [
+      52381,
+      13063,
+      92
+    ]
+  },
+  "relocated_audit": {
+    "plane_id": 0,
+    "clinical_label": null,
+    "counts": [
+      52381,
+      13063,
+      92
+    ],
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "d89e495e0f224b06250fed66da9913785bf5b874",
+    "unit": "1",
+    "uri": "outputs/mask.png",
+    "method": "labor_seg",
+    "sha256": "42d88859fc334a43e93a47d64f6bd131b73b32b746d0393019ea4a7808f32a50",
+    "elapsed_s": 0.344
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

@@ -1,0 +1,804 @@
+{
+  "$defs": {
+    "ArgumentBinding": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "0.8",
+          "default": "0.8",
+          "enum": [
+            "0.8"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "parameter": {
+          "title": "Parameter",
+          "type": "string"
+        },
+        "slot": {
+          "title": "Slot",
+          "type": "string"
+        },
+        "operation": {
+          "default": "identity",
+          "enum": [
+            "identity",
+            "unwrap_value",
+            "enum_map",
+            "quantity_to_scalar"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "enum_map": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "integer"
+              }
+            ]
+          },
+          "title": "Enum Map",
+          "type": "object"
+        }
+      },
+      "required": [
+        "parameter",
+        "slot"
+      ],
+      "title": "ArgumentBinding",
+      "type": "object"
+    },
+    "BindingPoint": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "0.8",
+          "default": "0.8",
+          "enum": [
+            "0.8"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "tool_ref": {
+          "title": "Tool Ref",
+          "type": "string"
+        },
+        "asset_ref": {
+          "title": "Asset Ref",
+          "type": "string"
+        },
+        "phase": {
+          "title": "Phase",
+          "type": "string"
+        },
+        "requirement": {
+          "default": "MANDATORY",
+          "enum": [
+            "MANDATORY",
+            "OPTIONAL"
+          ],
+          "title": "Requirement",
+          "type": "string"
+        }
+      },
+      "required": [
+        "tool_ref",
+        "asset_ref",
+        "phase"
+      ],
+      "title": "BindingPoint",
+      "type": "object"
+    },
+    "CompositionStep": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "0.8",
+          "default": "0.8",
+          "enum": [
+            "0.8"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "step_id": {
+          "title": "Step Id",
+          "type": "string"
+        },
+        "tool_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tool Ref"
+        },
+        "operation": {
+          "anyOf": [
+            {
+              "enum": [
+                "add",
+                "subtract",
+                "multiply",
+                "divide",
+                "compare",
+                "select"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Operation"
+        },
+        "inputs": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Inputs",
+          "type": "object"
+        },
+        "output": {
+          "$ref": "#/$defs/ToolSlot"
+        },
+        "condition": {
+          "title": "Condition",
+          "type": "object"
+        }
+      },
+      "required": [
+        "step_id",
+        "inputs",
+        "output"
+      ],
+      "title": "CompositionStep",
+      "type": "object"
+    },
+    "MediaSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "0.8",
+          "default": "0.8",
+          "enum": [
+            "0.8"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "modality": {
+          "maxLength": 40,
+          "minLength": 1,
+          "title": "Modality",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "image_2d",
+            "volume_3d",
+            "volume_4d",
+            "series",
+            "whole_slide",
+            "waveform",
+            "cine"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "formats": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Formats",
+          "type": "array"
+        },
+        "view": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "View"
+        }
+      },
+      "required": [
+        "modality",
+        "kind"
+      ],
+      "title": "MediaSpec",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "0.8",
+          "default": "0.8",
+          "enum": [
+            "0.8"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "languages": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Languages",
+          "type": "array"
+        },
+        "phases": {
+          "default": [],
+          "items": {
+            "enum": [
+              "planning",
+              "evidence",
+              "selection",
+              "normalization",
+              "binding",
+              "recovery",
+              "media"
+            ],
+            "type": "string"
+          },
+          "title": "Phases",
+          "type": "array"
+        },
+        "tool_refs": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Tool Refs",
+          "type": "array"
+        },
+        "metrics": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Metrics",
+          "type": "array"
+        },
+        "interface_hashes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Interface Hashes",
+          "type": "array"
+        },
+        "required_fields": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Fields",
+          "type": "array"
+        },
+        "required_evidence": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Evidence",
+          "type": "array"
+        },
+        "allowed_operations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Operations",
+          "type": "array"
+        },
+        "excluded_conditions": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Excluded Conditions",
+          "type": "array"
+        }
+      },
+      "title": "Scope",
+      "type": "object"
+    },
+    "ToolSlot": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "0.8",
+          "default": "0.8",
+          "enum": [
+            "0.8"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "name": {
+          "pattern": "^[A-Za-z_][A-Za-z0-9_]*$",
+          "title": "Name",
+          "type": "string"
+        },
+        "semantic": {
+          "title": "Semantic",
+          "type": "string"
+        },
+        "value_type": {
+          "default": "quantity",
+          "enum": [
+            "quantity",
+            "integer",
+            "boolean",
+            "enum",
+            "date",
+            "days",
+            "text"
+          ],
+          "title": "Value Type",
+          "type": "string"
+        },
+        "unit": {
+          "default": "1",
+          "title": "Unit",
+          "type": "string"
+        },
+        "required": {
+          "default": true,
+          "title": "Required",
+          "type": "boolean"
+        },
+        "minimum": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Minimum"
+        },
+        "maximum": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Maximum"
+        },
+        "choices": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Choices",
+          "type": "array"
+        },
+        "choice_aliases": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Choice Aliases",
+          "type": "object"
+        },
+        "aliases": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "allowed_subjects": {
+          "default": [
+            "patient"
+          ],
+          "items": {
+            "enum": [
+              "patient",
+              "mother",
+              "father",
+              "sister",
+              "brother",
+              "donor",
+              "recipient",
+              "other"
+            ],
+            "type": "string"
+          },
+          "title": "Allowed Subjects",
+          "type": "array"
+        },
+        "time_policy": {
+          "default": "target",
+          "description": "Use target time for measurements. any is for explicitly reviewed historical/immutable inputs, never an implicit normal value.",
+          "enum": [
+            "target",
+            "any"
+          ],
+          "title": "Time Policy",
+          "type": "string"
+        },
+        "producer_metric": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Producer Metric"
+        },
+        "producer_method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Producer Method"
+        },
+        "evidence_required": {
+          "default": true,
+          "title": "Evidence Required",
+          "type": "boolean"
+        },
+        "constant": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Constant"
+        },
+        "source": {
+          "default": "evidence",
+          "enum": [
+            "evidence",
+            "media",
+            "producer"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "media_phase": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Media Phase"
+        },
+        "media_spec": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MediaSpec"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "name",
+        "semantic"
+      ],
+      "title": "ToolSlot",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.8",
+      "default": "0.8",
+      "enum": [
+        "0.8"
+      ],
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "asset_id": {
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_.-]*$",
+      "title": "Asset Id",
+      "type": "string"
+    },
+    "version": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "string"
+        }
+      ],
+      "default": 1,
+      "title": "Version"
+    },
+    "state": {
+      "default": "ACTIVE",
+      "enum": [
+        "DRAFT",
+        "PENDING_REVIEW",
+        "ACTIVE",
+        "DEPENDENCY_ONLY",
+        "DORMANT",
+        "QUARANTINED",
+        "RETIRED"
+      ],
+      "title": "State",
+      "type": "string"
+    },
+    "description": {
+      "default": "",
+      "title": "Description",
+      "type": "string"
+    },
+    "scope": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Scope",
+      "type": "array"
+    },
+    "applicability": {
+      "$ref": "#/$defs/Scope"
+    },
+    "metric": {
+      "title": "Metric",
+      "type": "string"
+    },
+    "method": {
+      "title": "Method",
+      "type": "string"
+    },
+    "aliases": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Aliases",
+      "type": "array"
+    },
+    "bindings": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Bindings",
+      "type": "array"
+    },
+    "binding_points": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/BindingPoint"
+      },
+      "title": "Binding Points",
+      "type": "array"
+    },
+    "mapping": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Mapping",
+      "type": "object"
+    },
+    "adapter": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ArgumentBinding"
+      },
+      "title": "Adapter",
+      "type": "array"
+    },
+    "argument_contract": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ArgumentBinding"
+      },
+      "title": "Argument Contract",
+      "type": "array"
+    },
+    "dependencies": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Dependencies",
+      "type": "object"
+    },
+    "source": {
+      "default": "https://github.com/vitaldb/medcalc/blob/bed17b93acb83246ad86e6338ebea23e95480ec7/medcalc/calculator.py",
+      "title": "Source",
+      "type": "string"
+    },
+    "category": {
+      "default": "EQUATION",
+      "enum": [
+        "EQUATION",
+        "RULE",
+        "SEMANTIC",
+        "IMAGING"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "domains": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Domains",
+      "type": "array"
+    },
+    "inputs": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ToolSlot"
+      },
+      "title": "Inputs",
+      "type": "array"
+    },
+    "output": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ToolSlot"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "entrypoint": {
+      "default": "",
+      "title": "Entrypoint",
+      "type": "string"
+    },
+    "source_code": {
+      "default": "",
+      "title": "Source Code",
+      "type": "string"
+    },
+    "source_revision": {
+      "default": "",
+      "title": "Source Revision",
+      "type": "string"
+    },
+    "review_status": {
+      "default": "PENDING_REVIEW",
+      "enum": [
+        "APPROVED",
+        "EXPERIMENTAL",
+        "PENDING_REVIEW",
+        "REJECTED"
+      ],
+      "title": "Review Status",
+      "type": "string"
+    },
+    "review_evidence": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Review Evidence",
+      "type": "array"
+    },
+    "eligibility": {
+      "default": [],
+      "items": {
+        "type": "object"
+      },
+      "title": "Eligibility",
+      "type": "array"
+    },
+    "composition": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/CompositionStep"
+      },
+      "title": "Composition",
+      "type": "array"
+    },
+    "result_key": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Result Key"
+    },
+    "timeout_seconds": {
+      "default": 10,
+      "exclusiveMinimum": 0.0,
+      "maximum": 180.0,
+      "title": "Timeout Seconds",
+      "type": "number"
+    }
+  },
+  "required": [
+    "asset_id",
+    "metric",
+    "method",
+    "aliases"
+  ],
+  "title": "Tool",
+  "type": "object"
+}

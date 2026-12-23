@@ -1,0 +1,19 @@
+{
+  "integrity_cases": 11,
+  "short_timeout": {
+    "error": "TimeoutError",
+    "elapsed": 0.109
+  },
+  "misaligned_origin": {
+    "error": "ValueError",
+    "elapsed": 0.218
+  },
+  "empty_mask": {
+    "error": "ValueError",
+    "elapsed": 0.203
+  },
+  "invalid_nifti": {
+    "error": "ValueError",
+    "elapsed": 0.359
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "asset_id": "cv.simpleitk.n4",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.simpleitk.n4",
+    "stdout": "{\"asset_id\": \"cv.simpleitk.n4\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.0691,
+    "tree_rss_mib": 18.5
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.simpleitk.n4 --smoke",
+    "stdout": "{\"asset_id\": \"cv.simpleitk.n4\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/image.nii.gz\", \"unit\": \"1\"}",
+    "seconds": 0.9912,
+    "tree_rss_mib": 83.3
+  },
+  "output": {
+    "shape": [
+      40,
+      48,
+      48
+    ],
+    "mean": 32.95771026611328,
+    "std": 47.907371520996094
+  },
+  "relocated_audit": {
+    "shape_zyx": [
+      40,
+      48,
+      48
+    ],
+    "spacing_zyx_mm": [
+      2.0,
+      1.2999999523162842,
+      1.100000023841858
+    ],
+    "origin_lps_mm": [
+      20.0,
+      12.0,
+      8.0
+    ],
+    "direction_lps": [
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "params": {
+      "iterations": [
+        30,
+        20
+      ],
+      "mask_count": 29848
+    },
+    "media_id": {
+      "image": "image-1",
+      "mask": "mask-1"
+    },
+    "revision": "ff80980f841953582b1f6f2815a1879ddfa62783",
+    "unit": "1",
+    "uri": "outputs/image.nii.gz",
+    "method": "n4",
+    "sha256": "16f06200f02baf76aa2d5954937f59f11c20c302ffe5ec1a7ea5c05ef61648ba",
+    "elapsed_s": 0.875
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

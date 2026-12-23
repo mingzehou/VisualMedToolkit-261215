@@ -1,0 +1,44 @@
+{
+  "case_id": "bspline-demo",
+  "question": "请输出MRI 三次 B 样条等距重采样图。",
+  "patient_note": "",
+  "lang": "zh",
+  "media": [
+    {
+      "media_id": "image-1",
+      "uri": "inputs/image.nii.gz",
+      "modality": "MRI",
+      "kind": "volume_3d",
+      "format": "nifti",
+      "geometry": {
+        "shape": [
+          40,
+          48,
+          48
+        ],
+        "spacing_mm": [
+          2.0,
+          1.2999999523162842,
+          1.100000023841858
+        ],
+        "origin_lps_mm": [
+          20.0,
+          12.0,
+          8.0
+        ],
+        "direction_lps": [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "view": "structural"
+    }
+  ]
+}

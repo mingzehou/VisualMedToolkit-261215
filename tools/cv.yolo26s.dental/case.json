@@ -1,0 +1,22 @@
+{
+  "case_id": "dental-demo",
+  "question": "请输出全景牙片四类检测框。",
+  "patient_note": "",
+  "lang": "zh",
+  "media": [
+    {
+      "media_id": "image-1",
+      "uri": "inputs/image.png",
+      "modality": "XR",
+      "kind": "image_2d",
+      "format": "png",
+      "geometry": {
+        "shape": [
+          1504,
+          2872
+        ]
+      },
+      "view": "dental_panoramic"
+    }
+  ]
+}

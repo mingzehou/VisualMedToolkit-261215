@@ -1,0 +1,140 @@
+# Whole-Heart YOLO26 Detector
+
+Whole-heart + LV bounding-box detection on cardiac MR. Drop-in replacement for
+the legacy `whole_heart_yolov9` package, ~10× smaller checkpoints with
+comparable accuracy on the same val split.
+
+## Classes
+
+| ID | Name |
+|---|---|
+| 0 | `whole_heart` |
+| 1 | `left_ventricle` |
+
+> Note: the legacy `whole_heart_yolov9.__init__.py` docstring labels class 1
+> as "myocardium", but the underlying training labels (then and now) are
+> `left_ventricle`. We use the data's own naming here.
+
+## What's different from `whole_heart_yolov9`
+
+| Aspect | `whole_heart_yolov9` (legacy) | `whole_heart_yolov26` (this) |
+|---|---|---|
+| Backbone | YOLOv9-c | YOLO26 nano (default) + small |
+| `.pt` size | ~100 MB | ~6 MB / ~22 MB |
+| `.onnx` size | ~200 MB | ~12 MB / ~40 MB |
+| ONNX NMS | Python-side | End-to-end in graph (`nms=True`) |
+| Input size | 640 | 640 (dynamic ONNX, any 32-multiple works) |
+| Variants shipped | One ONNX | Nano + Small, both `.pt` and `.onnx` |
+
+The `.detect()` output dict schema is unchanged (`{whole_heart: [...],
+left_ventricle: [...]}`), so consumers work without modification.
+
+## Usage
+
+### ONNX backend (default, no PyTorch needed)
+
+```python
+import cv2
+from cardiac_toolkit.detection.models.whole_heart_yolov26 import WholeHeartDetectorYOLOv26
+
+# Defaults to bundled nano ONNX
+detector = WholeHeartDetectorYOLOv26()
+
+img = cv2.imread("cmr_slice.png", cv2.IMREAD_GRAYSCALE)
+result = detector.detect([img], conf_thres=0.5)[0]
+
+for hb in result["whole_heart"]:
+    print(f"whole heart: ({hb['x1']:.0f}, {hb['y1']:.0f}) — ({hb['x2']:.0f}, {hb['y2']:.0f})  conf={hb['conf']:.2f}")
+```
+
+### Use the small variant
+
+```python
+from pathlib import Path
+from cardiac_toolkit.detection.models.whole_heart_yolov26 import WholeHeartDetectorYOLOv26ONNX
+
+ckpt = Path(__file__).parent / "checkpoints" / "whole_heart_yolov26s.onnx"
+detector = WholeHeartDetectorYOLOv26ONNX(model_path=ckpt)
+```
+
+### PyTorch backend (requires `ultralytics`)
+
+```python
+from cardiac_toolkit.detection.models.whole_heart_yolov26 import WholeHeartDetectorYOLOv26PyTorch
+
+detector = WholeHeartDetectorYOLOv26PyTorch(device="cuda")
+result = detector.detect([img])[0]
+```
+
+## Output format
+
+```python
+{
+    "whole_heart":     [{"x1": float, "y1": float, "x2": float, "y2": float, "conf": float, "class": 0}, ...],
+    "left_ventricle":  [{"x1": float, "y1": float, "x2": float, "y2": float, "conf": float, "class": 1}, ...],
+}
+```
+
+Coordinates are in the input image's own pixel space. With `one_per_class=True`
+(default) only the highest-confidence detection per class is returned, which
+matches the typical cardiac use case (one heart, one LV per frame).
+
+## Re-exporting ONNX from `.pt`
+
+```bash
+python -m cardiac_toolkit.detection.models.whole_heart_yolov26.export_to_onnx
+```
+
+Uses `dynamic=True, simplify=True, opset=12, half=False, nms=True` — output
+shape `(batch, max_det, 6)` with rows `[x1, y1, x2, y2, conf, class]`,
+already NMS'd in graph.
+
+## Training provenance
+
+> **Develop folder:**
+> `tasks/task_2026_04_25_retrain_whole_heart_LV_RV_detection/`
+
+Training data: `data/2025-04-26-cardio-onc-manually-labeled/2025_04_26_all_views/`
+— 2,379 train + 672 val images, manually-labeled cardio-onc cohort, all SAX/LAX
+views, mixed cine + LGE PSIR/MAG.
+
+Training config (round 1):
+
+```yaml
+model: yolo26{n,s}.pt
+imgsz: 640
+epochs: 200
+patience: 30
+batch: 16
+optimizer: AdamW
+lr0: 0.001
+weight_decay: 0.0001
+degrees: 180
+flipud: 0.5
+fliplr: 0.5
+mosaic: 1.0
+mixup: 0.1
+```
+
+## Files
+
+```
+whole_heart_yolov26/
+├── __init__.py
+├── detector_onnx.py                  # WholeHeartDetectorYOLOv26ONNX (default)
+├── detector.py                       # WholeHeartDetectorYOLOv26PyTorch (optional)
+├── export_to_onnx.py                 # .pt → .onnx helper
+├── README.md                         # this file
+└── checkpoints/
+    ├── whole_heart_yolov26n.pt
+    ├── whole_heart_yolov26n.onnx     # default
+    ├── whole_heart_yolov26s.pt
+    └── whole_heart_yolov26s.onnx
+```
+
+## Related
+
+- `cardiac_toolkit.detection.models.whole_heart_yolov9` — legacy detector,
+  still importable for backward compatibility.
+- `cardiac_toolkit.detection.models.lv_rv_yolov26` — companion 3-class LV/RV
+  detector trained on ACDC.

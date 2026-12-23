@@ -1,0 +1,9 @@
+{
+  "shape_yx": [
+    1913,
+    1067
+  ],
+  "boxes": [],
+  "conf_threshold": 0.25,
+  "nms_iou": 0.7
+}

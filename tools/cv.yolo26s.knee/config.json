@@ -1,0 +1,19 @@
+{
+  "op": "knee",
+  "revision": "6f2e964625b583143fcab64b3333812fb80c67ba",
+  "slots": {
+    "image": {
+      "modality": "XR",
+      "kind": "image_2d",
+      "formats": [
+        "png",
+        "jpeg"
+      ],
+      "view": "knee_ap"
+    }
+  },
+  "product": "boxes.json",
+  "files": {
+    "weights/best.onnx": "99552cc5dd944afa54a5f8d836b76709f0035204ac00181d7246a15b024d1b30"
+  }
+}

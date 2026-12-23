@@ -1,0 +1,23 @@
+{
+  "op": "ucl_fl",
+  "revision": "c1237b5ec10ba1e2939abfbee064aba1c8d31bd9",
+  "slots": {
+    "image": {
+      "modality": "US",
+      "kind": "image_2d",
+      "formats": [
+        "png",
+        "jpeg"
+      ],
+      "view": "fetal_femur"
+    }
+  },
+  "product": "landmarks.json",
+  "files": {
+    "vendor/core/evaluation.py": "2413cde206914148d43d20c3fd8f45537f989dc73021e6e6d0af3b234c640827",
+    "vendor/hrnet.py": "ee080ccf252a314da41c8e1b7a73f1d833437d4f933d840a5f462b5aee6315df",
+    "vendor/model.yaml": "45972d4b811c969b9a86400400d5f914ab4e57385585d4815fec6406938088c2",
+    "vendor/utils/transforms.py": "ad936653fddf2414573fcc2afc0e3cbe7ee68a3977cda76832288d53e3e8762f",
+    "weights/final_state.pth": "be2dee7854116d933782503c48f30e2e42ad5db77f98d27822acce41074e522a"
+  }
+}

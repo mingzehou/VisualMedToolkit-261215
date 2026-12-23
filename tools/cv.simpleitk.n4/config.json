@@ -1,0 +1,24 @@
+{
+  "op": "n4",
+  "revision": "ff80980f841953582b1f6f2815a1879ddfa62783",
+  "slots": {
+    "image": {
+      "modality": "MRI",
+      "kind": "volume_3d",
+      "formats": [
+        "nifti"
+      ],
+      "view": "structural"
+    },
+    "mask": {
+      "modality": "MRI",
+      "kind": "volume_3d",
+      "formats": [
+        "nifti"
+      ],
+      "view": "foreground_mask"
+    }
+  },
+  "product": "image.nii.gz",
+  "files": {}
+}

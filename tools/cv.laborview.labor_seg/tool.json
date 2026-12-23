@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.laborview.labor_seg",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "laborview_labor_seg",
+  "method": "MobileViT-S-ONNX",
+  "aliases": [
+    "LaborView 产时耻骨联合与胎头掩膜",
+    "LaborView intrapartum mask",
+    "laborview_labor_seg"
+  ],
+  "description": "LaborView 产时耻骨联合与胎头掩膜 / LaborView intrapartum mask",
+  "source": "https://huggingface.co/samwell/laborview-ultrasound",
+  "source_revision": "d89e495e0f224b06250fed66da9913785bf5b874",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "labor_seg",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "intrapartum_midsagittal_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "US",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "intrapartum_midsagittal"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "laborview_labor_seg",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

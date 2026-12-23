@@ -1,0 +1,44 @@
+{
+  "asset_id": "cv.yolo26s.cardiac",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "yolo26s_cardiac",
+  "method": "YOLO26s-CardiacToolkit",
+  "aliases": [
+    "心脏短轴 MRI 全心和左室检测框",
+    "cardiac MR whole heart and LV boxes",
+    "yolo26s_cardiac"
+  ],
+  "description": "心脏短轴 MRI 全心和左室检测框 / cardiac MR whole heart and LV boxes",
+  "source": "https://huggingface.co/JerryX/cardiac_toolkit",
+  "source_revision": "9ced79555b1472ac989f283fd69ab2ec8158354b",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "cardiac",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "cardiac_sax_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "MRI",
+        "kind": "image_2d",
+        "formats": [
+          "png"
+        ],
+        "view": "cardiac_sax"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "yolo26s_cardiac",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

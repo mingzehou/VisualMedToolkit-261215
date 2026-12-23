@@ -1,0 +1,41 @@
+{
+  "asset_id": "cv.yolo26s.dental",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.dental",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.dental\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1004,
+    "tree_rss_mib": 20.63
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.dental --smoke",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.dental\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/boxes.json\", \"unit\": \"1\"}",
+    "seconds": 0.7364,
+    "tree_rss_mib": 196.2
+  },
+  "output": {
+    "count": 3,
+    "classes": [
+      "Fillings",
+      "Fillings",
+      "Fillings"
+    ]
+  },
+  "relocated_audit": {
+    "count": 3,
+    "shape_yx": [
+      1504,
+      2872
+    ],
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "ee12fa52d8b4600845df765eca0af6a19b348374",
+    "unit": "1",
+    "uri": "outputs/boxes.json",
+    "method": "dental",
+    "sha256": "07e9c8b7184cc4f2864abaf6eadf50a4342ba2ad82751a8e7b76d74777e27b45",
+    "elapsed_s": 0.594
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.yolo26s.polyp",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "yolo26s_polyp",
+  "method": "PolypRegimeBench-PolypGen-seed88",
+  "aliases": [
+    "白光内镜息肉检测框",
+    "WLI polyp boxes",
+    "yolo26s_polyp"
+  ],
+  "description": "白光内镜息肉检测框 / WLI polyp boxes",
+  "source": "https://huggingface.co/AI-for-Medicine-and-Health/polyp-regime-bench-models",
+  "source_revision": "d805183547893545a53d68c917fa613818f5b7f3",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "polyp",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "colonoscopy_wli_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "ENDO",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "colonoscopy_wli"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "yolo26s_polyp",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

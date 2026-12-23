@@ -1,0 +1,45 @@
+{
+  "asset_id": "cv.yolo26s.dental",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "yolo26s_dental",
+  "method": "YOLO26s-ONNX-dental",
+  "aliases": [
+    "全景牙片四类检测框",
+    "panoramic dental findings",
+    "yolo26s_dental"
+  ],
+  "description": "全景牙片四类检测框 / panoramic dental findings",
+  "source": "https://huggingface.co/kenantabak/yolo26s-dental-xray-pathology-detection-tr",
+  "source_revision": "ee12fa52d8b4600845df765eca0af6a19b348374",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "dental",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "dental_panoramic_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "XR",
+        "kind": "image_2d",
+        "formats": [
+          "png",
+          "jpeg"
+        ],
+        "view": "dental_panoramic"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "yolo26s_dental",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

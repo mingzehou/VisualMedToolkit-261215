@@ -1,0 +1,127 @@
+{
+  "labor/laborview_mobilevit": {
+    "inputs": {
+      "pixel_values": [
+        1,
+        3,
+        256,
+        256
+      ]
+    },
+    "outputs": {
+      "seg_probs": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "plane_pred": [
+        1
+      ]
+    },
+    "elements": 5417109,
+    "metadata": {},
+    "plane_pred": [
+      "ArgMax",
+      {
+        "/model/cls_head/Gemm_output_0": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "dental/best": {
+    "inputs": {
+      "images": [
+        "batch",
+        3,
+        "height",
+        "width"
+      ]
+    },
+    "outputs": {
+      "output0": [
+        "batch",
+        "Concatoutput0_dim_1",
+        "anchors"
+      ]
+    },
+    "elements": 9488876,
+    "metadata": {
+      "description": "Ultralytics YOLO26s model trained on /dev/shm/evren-01a1f30c-b466-7ce0-93ce-f9603d6774b2/data.yaml",
+      "author": "Ultralytics",
+      "date": "2026-11-19T12:09:55.034060",
+      "version": "8.3.0",
+      "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+      "docs": "https://docs.ultralytics.com",
+      "stride": "32",
+      "task": "detect",
+      "batch": "1",
+      "imgsz": "[640, 640]",
+      "names": "{0: 'Cavity', 1: 'Fillings', 2: 'Impacted Tooth', 3: 'Implant'}"
+    }
+  },
+  "knee/best": {
+    "inputs": {
+      "images": [
+        "batch",
+        3,
+        "height",
+        "width"
+      ]
+    },
+    "outputs": {
+      "output0": [
+        "batch",
+        "Concatoutput0_dim_1",
+        "anchors"
+      ]
+    },
+    "elements": 9487651,
+    "metadata": {
+      "description": "Ultralytics YOLO26s model trained on /dev/shm/evren-01a200ca-c3c7-71f2-bca2-70b81a9fe15a/data.yaml",
+      "author": "Ultralytics",
+      "date": "2026-11-22T04:13:51.922043",
+      "version": "8.3.0",
+      "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+      "docs": "https://docs.ultralytics.com",
+      "stride": "32",
+      "task": "detect",
+      "batch": "1",
+      "imgsz": "[320, 320]",
+      "names": "{0: 'acl'}"
+    }
+  },
+  "micro/best": {
+    "inputs": {
+      "images": [
+        "batch",
+        3,
+        "height",
+        "width"
+      ]
+    },
+    "outputs": {
+      "output0": [
+        "batch",
+        "Concatoutput0_dim_1",
+        "anchors"
+      ]
+    },
+    "elements": 9487715,
+    "metadata": {
+      "description": "Ultralytics YOLO26s model trained on /dev/shm/evren-01a23427-cc65-78e1-8beb-bf53d4406adc/data.yaml",
+      "author": "Ultralytics",
+      "date": "2026-12-02T03:31:41.264304",
+      "version": "8.3.0",
+      "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+      "docs": "https://docs.ultralytics.com",
+      "stride": "32",
+      "task": "detect",
+      "batch": "1",
+      "imgsz": "[640, 640]",
+      "names": "{0: 'cyst'}"
+    }
+  }
+}

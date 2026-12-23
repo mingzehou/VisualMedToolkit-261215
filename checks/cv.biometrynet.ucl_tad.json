@@ -1,0 +1,62 @@
+{
+  "asset_id": "cv.biometrynet.ucl_tad",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.biometrynet.ucl_tad",
+    "stdout": "{\"asset_id\": \"cv.biometrynet.ucl_tad\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1036,
+    "tree_rss_mib": 20.4
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.biometrynet.ucl_tad --smoke",
+    "stdout": "{\"asset_id\": \"cv.biometrynet.ucl_tad\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/landmarks.json\", \"unit\": \"1\"}",
+    "seconds": 2.1457,
+    "tree_rss_mib": 335.36
+  },
+  "output": {
+    "metric": "TAD",
+    "distance_mm": 52.49521756776149
+  },
+  "relocated_audit": {
+    "metric": "TAD",
+    "shape_yx": [
+      720,
+      960
+    ],
+    "crop_cx_cy_side_px": [
+      480.0,
+      360.0,
+      750.0
+    ],
+    "points_xy_px": [
+      [
+        553.0,
+        286.0
+      ],
+      [
+        588.0,
+        532.0
+      ]
+    ],
+    "peaks": [
+      0.3869589865207672,
+      0.09307418763637543
+    ],
+    "distance_px": 248.47735595703125,
+    "spacing_yx_mm": [
+      0.211267605633803,
+      0.211267605633803
+    ],
+    "distance_mm": 52.49521756776149,
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "c1237b5ec10ba1e2939abfbee064aba1c8d31bd9",
+    "unit": "1",
+    "uri": "outputs/landmarks.json",
+    "method": "ucl_tad",
+    "sha256": "5805d4745278afd9153ff7753a5952ab4996308bf178998cfd648cf15268c226",
+    "elapsed_s": 2.063
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}

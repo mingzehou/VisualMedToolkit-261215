@@ -1,0 +1,22 @@
+{
+  "case_id": "aop_seg-demo",
+  "question": "请输出AoP-SAM 产时耻骨联合与胎头掩膜。",
+  "patient_note": "",
+  "lang": "zh",
+  "media": [
+    {
+      "media_id": "image-1",
+      "uri": "inputs/image.png",
+      "modality": "US",
+      "kind": "image_2d",
+      "format": "png",
+      "geometry": {
+        "shape": [
+          256,
+          256
+        ]
+      },
+      "view": "intrapartum_midsagittal"
+    }
+  ]
+}

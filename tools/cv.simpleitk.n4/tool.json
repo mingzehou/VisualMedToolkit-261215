@@ -1,0 +1,60 @@
+{
+  "asset_id": "cv.simpleitk.n4",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "simpleitk_n4",
+  "method": "simpleitk-n4",
+  "aliases": [
+    "MRI N4 偏置场校正图",
+    "N4 corrected MRI",
+    "simpleitk_n4"
+  ],
+  "description": "MRI N4 偏置场校正图 / N4 corrected MRI",
+  "source": "https://github.com/SimpleITK/SimpleITK",
+  "source_revision": "ff80980f841953582b1f6f2815a1879ddfa62783",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "n4",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "structural_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "MRI",
+        "kind": "volume_3d",
+        "formats": [
+          "nifti"
+        ],
+        "view": "structural"
+      }
+    },
+    {
+      "name": "mask",
+      "semantic": "foreground_mask_mask",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "MRI",
+        "kind": "volume_3d",
+        "formats": [
+          "nifti"
+        ],
+        "view": "foreground_mask"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "simpleitk_n4",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

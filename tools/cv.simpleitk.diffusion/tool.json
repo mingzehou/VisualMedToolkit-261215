@@ -1,0 +1,44 @@
+{
+  "asset_id": "cv.simpleitk.diffusion",
+  "version": "1.0.0",
+  "category": "IMAGING",
+  "metric": "simpleitk_diffusion",
+  "method": "simpleitk-diffusion",
+  "aliases": [
+    "MRI 曲率各向异性扩散去噪图",
+    "curvature diffusion MRI",
+    "simpleitk_diffusion"
+  ],
+  "description": "MRI 曲率各向异性扩散去噪图 / curvature diffusion MRI",
+  "source": "https://github.com/SimpleITK/SimpleITK",
+  "source_revision": "ff80980f841953582b1f6f2815a1879ddfa62783",
+  "review_status": "PENDING_REVIEW",
+  "state": "DRAFT",
+  "dependencies": {},
+  "entrypoint": "diffusion",
+  "timeout_seconds": 120,
+  "inputs": [
+    {
+      "name": "image",
+      "semantic": "structural_image",
+      "value_type": "text",
+      "unit": "1",
+      "source": "media",
+      "required": true,
+      "media_spec": {
+        "modality": "MRI",
+        "kind": "volume_3d",
+        "formats": [
+          "nifti"
+        ],
+        "view": "structural"
+      }
+    }
+  ],
+  "output": {
+    "name": "value",
+    "semantic": "simpleitk_diffusion",
+    "value_type": "text",
+    "unit": "1"
+  }
+}

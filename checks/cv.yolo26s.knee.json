@@ -1,0 +1,37 @@
+{
+  "asset_id": "cv.yolo26s.knee",
+  "schema": "tool+case ok",
+  "basic": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.knee",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.knee\", \"basic_check\": \"ok\", \"executed\": false}",
+    "seconds": 0.1055,
+    "tree_rss_mib": 19.66
+  },
+  "smoke": {
+    "command": "python scripts/check_cv_standalone.py tools/cv.yolo26s.knee --smoke",
+    "stdout": "{\"asset_id\": \"cv.yolo26s.knee\", \"basic_check\": \"ok\", \"executed\": true, \"value\": \"outputs/boxes.json\", \"unit\": \"1\"}",
+    "seconds": 0.7561,
+    "tree_rss_mib": 198.24
+  },
+  "output": {
+    "count": 0,
+    "classes": []
+  },
+  "relocated_audit": {
+    "count": 0,
+    "shape_yx": [
+      1913,
+      1067
+    ],
+    "media_id": {
+      "image": "image-1"
+    },
+    "revision": "6f2e964625b583143fcab64b3333812fb80c67ba",
+    "unit": "1",
+    "uri": "outputs/boxes.json",
+    "method": "knee",
+    "sha256": "72d65bc63996543adcffca3985536d758ad552cf249a81862b8204541e4d2749",
+    "elapsed_s": 0.594
+  },
+  "invalid_inputs": "timeout, undeclared, traversal, duplicate rejected"
+}
